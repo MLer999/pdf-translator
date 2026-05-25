@@ -1,0 +1,41 @@
+[
+  {
+    "file": "2026416 第一回講義_s.pdf",
+    "profile": "slide",
+    "stats": {
+      "total": 25,
+      "no_adjustment": 0,
+      "expand_box": 25,
+      "shrink_font": 0,
+      "skip_shrink": 0,
+      "overflow": 0
+    },
+    "overflow_details": []
+  },
+  {
+    "file": "veas-article-p137_7.pdf",
+    "profile": "paper",
+    "stats": {
+      "total": 25,
+      "no_adjustment": 0,
+      "expand_box": 25,
+      "shrink_font": 0,
+      "skip_shrink": 0,
+      "overflow": 0
+    },
+    "overflow_details": []
+  },
+  {
+    "file": "案内用_2026_総合科学特論（web3・AI概論）授業計画.pdf",
+    "profile": "table",
+    "stats": {
+      "total": 25,
+      "no_adjustment": 0,
+      "expand_box": 25,
+      "shrink_font": 5,
+      "skip_shrink": 0,
+      "overflow": 0
+    },
+    "overflow_details": []
+  }
+]

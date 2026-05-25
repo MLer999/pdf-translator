@@ -1,0 +1,50 @@
+{
+  "file": "案内用_2026_総合科学特論（web3・AI概論）授業計画.pdf",
+  "profile": "table",
+  "src": "ja",
+  "tgt": "en",
+  "stats": {
+    "total_spans": 104,
+    "no_adjustment": 0,
+    "shrink_font": 25,
+    "expand_box": 101,
+    "skip_shrink": 0,
+    "retry": 3,
+    "overflow_warning": 3
+  },
+  "overflows": [
+    {
+      "page": 0,
+      "id": 20,
+      "source": "ロ ト タ イ プ を 高速に生成・ 改善でき る 「 バイ ブ コ ーディ ン グ」 の実践を 通じ て、",
+      "translation": "translated text translated text translated text translated text translated text translated text t",
+      "orig_font_size": 5.5,
+      "adjustments": [
+        "retry(3)",
+        "OVERFLOW: even at min_size=5.0pt the text exceeds the box"
+      ]
+    },
+    {
+      "page": 0,
+      "id": 21,
+      "source": "AI エ ージ ェ ン ト と 共にプ ロ セスを 進めながら 協働する 開発スタ イ ルを 身につける",
+      "translation": "translated text translated text translated text translated text translated text translated te",
+      "orig_font_size": 5.5,
+      "adjustments": [
+        "retry(3)",
+        "OVERFLOW: even at min_size=5.0pt the text exceeds the box"
+      ]
+    },
+    {
+      "page": 0,
+      "id": 25,
+      "source": "間ではイ ン タ ビ ュ ーや分析結果の共有、 ア イ デア 検討、 プ ロ ト タ イ プ 改善、 プ レ",
+      "translation": "translated text translated text translated text translated text translated text translated text t",
+      "orig_font_size": 5.5,
+      "adjustments": [
+        "retry(3)",
+        "OVERFLOW: even at min_size=5.0pt the text exceeds the box"
+      ]
+    }
+  ]
+}

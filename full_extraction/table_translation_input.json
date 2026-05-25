@@ -1,0 +1,871 @@
+{
+  "file": "案内用_2026_総合科学特論（web3・AI概論）授業計画.pdf",
+  "page_width": 841.7,
+  "page_height": 595.2,
+  "spans": [
+    {
+      "id": 0,
+      "text": "1．基本計画",
+      "font_size": 7.6,
+      "bbox_width": 42.1
+    },
+    {
+      "id": 1,
+      "text": "開講概要",
+      "font_size": 7.6,
+      "bbox_width": 30.6
+    },
+    {
+      "id": 2,
+      "text": "学年・",
+      "font_size": 7.6,
+      "bbox_width": 19.1
+    },
+    {
+      "id": 3,
+      "text": "学期",
+      "font_size": 7.6,
+      "bbox_width": 15.2
+    },
+    {
+      "id": 4,
+      "text": "曜日・",
+      "font_size": 7.6,
+      "bbox_width": 19.1
+    },
+    {
+      "id": 5,
+      "text": "時限",
+      "font_size": 7.6,
+      "bbox_width": 15.2
+    },
+    {
+      "id": 6,
+      "text": "特別講師",
+      "font_size": 7.6,
+      "bbox_width": 30.6
+    },
+    {
+      "id": 7,
+      "text": "予定人数",
+      "font_size": 7.6,
+      "bbox_width": 30.6
+    },
+    {
+      "id": 8,
+      "text": "履修人数",
+      "font_size": 7.6,
+      "bbox_width": 30.6
+    },
+    {
+      "id": 9,
+      "text": "科目責任者",
+      "font_size": 7.6,
+      "bbox_width": 38.3
+    },
+    {
+      "id": 10,
+      "text": "デジタル化の急速な進展に伴い、AIエージェントや生成AIをはじめとした新しい",
+      "font_size": 5.5,
+      "bbox_width": 198.4
+    },
+    {
+      "id": 11,
+      "text": "技術が日々生まれ、インターネット上の情報環境と開発手法は大きく変化してい",
+      "font_size": 5.5,
+      "bbox_width": 198.4
+    },
+    {
+      "id": 12,
+      "text": "ます。こうした社会的変化の中で、企業や組織では主体的に課題を見つけ出し、",
+      "font_size": 5.5,
+      "bbox_width": 196.9
+    },
+    {
+      "id": 13,
+      "text": "AIエージェントを含む多様なテクノロジーを適切に選択・活用しながら、実践的",
+      "font_size": 5.5,
+      "bbox_width": 198.7
+    },
+    {
+      "id": 14,
+      "text": "に課題解決へと導くアプローチが求められています。",
+      "font_size": 5.5,
+      "bbox_width": 130.6
+    },
+    {
+      "id": 15,
+      "text": "本講座では、AIエージェント、生成AI、ブロックチェーン技術、ノーコード／",
+      "font_size": 5.5,
+      "bbox_width": 193.2
+    },
+    {
+      "id": 16,
+      "text": "ローコード開発など近年の技術潮流を体系的に学び、これらを基盤として新しい",
+      "font_size": 5.5,
+      "bbox_width": 198.4
+    },
+    {
+      "id": 17,
+      "text": "サービスやアプリケーションの構想・設計・開発を行います。特に、対話型でプ",
+      "font_size": 5.5,
+      "bbox_width": 198.1
+    },
+    {
+      "id": 18,
+      "text": "ロトタイプを高速に生成・改善できる「バイブコーディング」の実践を通じて、",
+      "font_size": 5.5,
+      "bbox_width": 196.9
+    },
+    {
+      "id": 19,
+      "text": "AIエージェントと共にプロセスを進めながら協働する開発スタイルを身につける",
+      "font_size": 5.5,
+      "bbox_width": 198.0
+    },
+    {
+      "id": 20,
+      "text": "ことを重視します。",
+      "font_size": 5.5,
+      "bbox_width": 47.8
+    },
+    {
+      "id": 21,
+      "text": "学習方法としては反転授業の手法を採用し、基礎となる講義はUdacity",
+      "font_size": 5.5,
+      "bbox_width": 173.7
+    },
+    {
+      "id": 22,
+      "text": "および",
+      "font_size": 5.5,
+      "bbox_width": 16.3
+    },
+    {
+      "id": 23,
+      "text": "ASU",
+      "font_size": 5.5,
+      "bbox_width": 9.1
+    },
+    {
+      "id": 24,
+      "text": "の教材を活用します。教材に基づく主要な講義内容は自宅学習とし、授業時",
+      "font_size": 5.5,
+      "bbox_width": 187.7
+    },
+    {
+      "id": 25,
+      "text": "間ではインタビューや分析結果の共有、アイデア検討、プロトタイプ改善、プレ",
+      "font_size": 5.5,
+      "bbox_width": 197.9
+    },
+    {
+      "id": 26,
+      "text": "ゼンテーションなど、実践的なアウトプットを中心に進めていきます。",
+      "font_size": 5.5,
+      "bbox_width": 174.8
+    },
+    {
+      "id": 27,
+      "text": "なお、本講座は最終的にプロトタイプを発展させ、発表可能な水準まで完成度を",
+      "font_size": 5.5,
+      "bbox_width": 197.9
+    },
+    {
+      "id": 28,
+      "text": "高めることを目指します。そのため、授業外でのインタビュー、企画立案、開発",
+      "font_size": 5.5,
+      "bbox_width": 198.7
+    },
+    {
+      "id": 29,
+      "text": "作業など、多岐にわたる取り組みが必須となります。これらの活動に継続的・主",
+      "font_size": 5.5,
+      "bbox_width": 198.7
+    },
+    {
+      "id": 30,
+      "text": "体的にコミットできない場合、受講は推奨できません。受講生には積極的な参加",
+      "font_size": 5.5,
+      "bbox_width": 198.7
+    },
+    {
+      "id": 31,
+      "text": "とプロジェクト遂行への責任が求められます。",
+      "font_size": 5.5,
+      "bbox_width": 114.1
+    },
+    {
+      "id": 32,
+      "text": "M1・",
+      "font_size": 7.6,
+      "bbox_width": 11.5
+    },
+    {
+      "id": 33,
+      "text": "M2",
+      "font_size": 7.6,
+      "bbox_width": 7.6
+    },
+    {
+      "id": 34,
+      "text": "春学期",
+      "font_size": 7.6,
+      "bbox_width": 22.9
+    },
+    {
+      "id": 35,
+      "text": "B3・",
+      "font_size": 7.6,
+      "bbox_width": 11.5
+    },
+    {
+      "id": 36,
+      "text": "4年生",
+      "font_size": 7.6,
+      "bbox_width": 19.1
+    },
+    {
+      "id": 37,
+      "text": "前期",
+      "font_size": 7.6,
+      "bbox_width": 15.2
+    },
+    {
+      "id": 38,
+      "text": "※ライブ配信形式",
+      "font_size": 7.6,
+      "bbox_width": 61.3
+    },
+    {
+      "id": 39,
+      "text": "授業期間：",
+      "font_size": 7.6,
+      "bbox_width": 34.5
+    },
+    {
+      "id": 40,
+      "text": "4/16-7/16まで",
+      "font_size": 7.6,
+      "bbox_width": 49.1
+    },
+    {
+      "id": 41,
+      "text": "木曜日",
+      "font_size": 7.6,
+      "bbox_width": 22.9
+    },
+    {
+      "id": 42,
+      "text": "7・",
+      "font_size": 7.6,
+      "bbox_width": 7.6
+    },
+    {
+      "id": 43,
+      "text": "8限",
+      "font_size": 7.6,
+      "bbox_width": 11.4
+    },
+    {
+      "id": 44,
+      "text": "15：",
+      "font_size": 7.6,
+      "bbox_width": 11.5
+    },
+    {
+      "id": 45,
+      "text": "00-17：",
+      "font_size": 7.6,
+      "bbox_width": 23.0
+    },
+    {
+      "id": 46,
+      "text": "00",
+      "font_size": 7.6,
+      "bbox_width": 7.6
+    },
+    {
+      "id": 47,
+      "text": "5名",
+      "font_size": 7.6,
+      "bbox_width": 11.4
+    },
+    {
+      "id": 48,
+      "text": "学部・大学院：",
+      "font_size": 5.5,
+      "bbox_width": 35.9
+    },
+    {
+      "id": 49,
+      "text": "600名程度",
+      "font_size": 5.5,
+      "bbox_width": 24.8
+    },
+    {
+      "id": 50,
+      "text": "社会人：",
+      "font_size": 5.5,
+      "bbox_width": 19.3
+    },
+    {
+      "id": 51,
+      "text": "380名程度",
+      "font_size": 5.5,
+      "bbox_width": 24.8
+    },
+    {
+      "id": 52,
+      "text": "伊藤",
+      "font_size": 7.6,
+      "bbox_width": 15.2
+    },
+    {
+      "id": 53,
+      "text": "穰一学長",
+      "font_size": 7.6,
+      "bbox_width": 30.6
+    },
+    {
+      "id": 54,
+      "text": "2．授業計画",
+      "font_size": 7.6,
+      "bbox_width": 42.1
+    },
+    {
+      "id": 55,
+      "text": "授業週",
+      "font_size": 7.6,
+      "bbox_width": 22.9
+    },
+    {
+      "id": 56,
+      "text": "授業テーマ",
+      "font_size": 7.6,
+      "bbox_width": 37.5
+    },
+    {
+      "id": 57,
+      "text": "1",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 58,
+      "text": "AIエージェント時代の開発と学習の全体像",
+      "font_size": 4.9,
+      "bbox_width": 86.8
+    },
+    {
+      "id": 59,
+      "text": "2",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 60,
+      "text": "課題発見と“問い”の深掘り",
+      "font_size": 7.0,
+      "bbox_width": 79.7
+    },
+    {
+      "id": 61,
+      "text": "3",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 62,
+      "text": "価値仮説づくり（アイデア拡張と絞り込み）",
+      "font_size": 5.0,
+      "bbox_width": 87.6
+    },
+    {
+      "id": 63,
+      "text": "4",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 64,
+      "text": "チーム開発基礎（AI",
+      "font_size": 5.8,
+      "bbox_width": 47.4
+    },
+    {
+      "id": 65,
+      "text": "×",
+      "font_size": 5.8,
+      "bbox_width": 5.8
+    },
+    {
+      "id": 66,
+      "text": "GitHub協働）",
+      "font_size": 5.8,
+      "bbox_width": 31.1
+    },
+    {
+      "id": 67,
+      "text": "5",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 68,
+      "text": "AIエージェント時代の創造性とこれからの学び方",
+      "font_size": 4.3,
+      "bbox_width": 87.5
+    },
+    {
+      "id": 69,
+      "text": "6",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 70,
+      "text": "ユースケース事例①",
+      "font_size": 5.2,
+      "bbox_width": 44.4
+    },
+    {
+      "id": 71,
+      "text": "+",
+      "font_size": 5.2,
+      "bbox_width": 2.6
+    },
+    {
+      "id": 72,
+      "text": "イテレーション①",
+      "font_size": 5.2,
+      "bbox_width": 35.6
+    },
+    {
+      "id": 73,
+      "text": "7",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 74,
+      "text": "ユースケース事例②",
+      "font_size": 5.2,
+      "bbox_width": 44.4
+    },
+    {
+      "id": 75,
+      "text": "+",
+      "font_size": 5.2,
+      "bbox_width": 2.6
+    },
+    {
+      "id": 76,
+      "text": "イテレーション②",
+      "font_size": 5.2,
+      "bbox_width": 35.6
+    },
+    {
+      "id": 77,
+      "text": "8",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 78,
+      "text": "中間発表",
+      "font_size": 7.0,
+      "bbox_width": 27.8
+    },
+    {
+      "id": 79,
+      "text": "9",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 80,
+      "text": "ユースケース事例③",
+      "font_size": 5.2,
+      "bbox_width": 44.4
+    },
+    {
+      "id": 81,
+      "text": "+",
+      "font_size": 5.2,
+      "bbox_width": 2.6
+    },
+    {
+      "id": 82,
+      "text": "イテレーション③",
+      "font_size": 5.2,
+      "bbox_width": 35.6
+    },
+    {
+      "id": 83,
+      "text": "10",
+      "font_size": 7.6,
+      "bbox_width": 7.6
+    },
+    {
+      "id": 84,
+      "text": "ユースケース事例④",
+      "font_size": 5.2,
+      "bbox_width": 44.4
+    },
+    {
+      "id": 85,
+      "text": "+",
+      "font_size": 5.2,
+      "bbox_width": 2.6
+    },
+    {
+      "id": 86,
+      "text": "イテレーション④",
+      "font_size": 5.2,
+      "bbox_width": 35.6
+    },
+    {
+      "id": 87,
+      "text": "11",
+      "font_size": 7.6,
+      "bbox_width": 7.6
+    },
+    {
+      "id": 88,
+      "text": "ピッチデッキ（発表構成・ストーリー）",
+      "font_size": 5.8,
+      "bbox_width": 85.6
+    },
+    {
+      "id": 89,
+      "text": "12",
+      "font_size": 7.6,
+      "bbox_width": 7.6
+    },
+    {
+      "id": 90,
+      "text": "仕上げ（プロトタイプ・表現・スライド）",
+      "font_size": 5.8,
+      "bbox_width": 86.9
+    },
+    {
+      "id": 91,
+      "text": "13",
+      "font_size": 7.6,
+      "bbox_width": 7.6
+    },
+    {
+      "id": 92,
+      "text": "最終プレゼンテーション",
+      "font_size": 7.0,
+      "bbox_width": 68.2
+    },
+    {
+      "id": 93,
+      "text": "最終発表に向けて体験設計、構成、スライド、プロトタイプの完成度を高める。",
+      "font_size": 7.0,
+      "bbox_width": 224.7
+    },
+    {
+      "id": 94,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 95,
+      "text": "完成したプロトタイプ／AIエージェントの発表を行い、学びを総括する。",
+      "font_size": 7.0,
+      "bbox_width": 203.5
+    },
+    {
+      "id": 96,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 97,
+      "text": "想定ユーザーの明確化、質問設計、検証ポイント整理など、インタビューの準備を行う。",
+      "font_size": 7.0,
+      "bbox_width": 252.7
+    },
+    {
+      "id": 98,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 99,
+      "text": "授業内インタビューを通じてインサイト抽出・価値仮説とプロトタイプの大幅改善を行う。",
+      "font_size": 7.0,
+      "bbox_width": 251.5
+    },
+    {
+      "id": 100,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 101,
+      "text": "価値を相手に伝えるための構成やストーリーを整理し、発表全体の流れを設計する。",
+      "font_size": 7.0,
+      "bbox_width": 245.9
+    },
+    {
+      "id": 102,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 103,
+      "text": "ユースケース①を題材に価値構造を分析し、学びを自テーマへ応用し軽い改善（イテレーション）を行う。",
+      "font_size": 7.0,
+      "bbox_width": 300.2
+    },
+    {
+      "id": 104,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 105,
+      "text": "ユースケース②から成功要因を抽出し、学びを基にプロトタイプ案を調整する。",
+      "font_size": 7.0,
+      "bbox_width": 227.7
+    },
+    {
+      "id": 106,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 107,
+      "text": "これまでの取り組み・価値仮説・検証内容を共有し、フィードバックを得て今後の方向性を定める。",
+      "font_size": 7.0,
+      "bbox_width": 281.5
+    },
+    {
+      "id": 108,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 109,
+      "text": "課題から価値仮説を立て、AIを用いて複数案を拡張・比較し、方向性を見極める手法を学ぶ。",
+      "font_size": 7.0,
+      "bbox_width": 270.4
+    },
+    {
+      "id": 110,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 111,
+      "text": "GitHub",
+      "font_size": 7.0,
+      "bbox_width": 19.9
+    },
+    {
+      "id": 112,
+      "text": "を用いた基本的な協働方法を理解し、AIによるコードレビューや作業分担の進め方を学ぶ。",
+      "font_size": 7.0,
+      "bbox_width": 263.9
+    },
+    {
+      "id": 113,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 114,
+      "text": "AIエージェントと共に創造し続けるための思考の拡張と、変化の中で学びを更新する視点を身につける。",
+      "font_size": 7.0,
+      "bbox_width": 301.3
+    },
+    {
+      "id": 115,
+      "text": "伊藤穰一",
+      "font_size": 7.6,
+      "bbox_width": 30.6
+    },
+    {
+      "id": 116,
+      "text": "授業内容",
+      "font_size": 7.6,
+      "bbox_width": 30.6
+    },
+    {
+      "id": 117,
+      "text": "担当教員",
+      "font_size": 7.6,
+      "bbox_width": 30.6
+    },
+    {
+      "id": 118,
+      "text": "AI時代の開発プロセスを理解し、エージェント活用・バイブコーディングを踏まえた授業全体の流れを把握する。",
+      "font_size": 7.0,
+      "bbox_width": 320.6
+    },
+    {
+      "id": 119,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 120,
+      "text": "身の回りの課題から価値の種を見つけ、AIとの対話を通じて問題の構造化・深い理解の方法を学ぶ。",
+      "font_size": 7.0,
+      "bbox_width": 293.1
+    },
+    {
+      "id": 121,
+      "text": "下瀬浩一、西村奈々、他",
+      "font_size": 7.6,
+      "bbox_width": 84.4
+    },
+    {
+      "id": 122,
+      "text": "「",
+      "font_size": 9.0,
+      "bbox_width": 4.5
+    },
+    {
+      "id": 123,
+      "text": "学部：",
+      "font_size": 9.0,
+      "bbox_width": 22.7
+    },
+    {
+      "id": 124,
+      "text": "総合科学特論（",
+      "font_size": 9.0,
+      "bbox_width": 59.2
+    },
+    {
+      "id": 125,
+      "text": "特別講座）",
+      "font_size": 9.0,
+      "bbox_width": 41.0
+    },
+    {
+      "id": 126,
+      "text": "」",
+      "font_size": 9.0,
+      "bbox_width": 4.5
+    },
+    {
+      "id": 127,
+      "text": "「",
+      "font_size": 9.0,
+      "bbox_width": 4.5
+    },
+    {
+      "id": 128,
+      "text": "大学院：",
+      "font_size": 9.0,
+      "bbox_width": 31.9
+    },
+    {
+      "id": 129,
+      "text": "大学院特別講義」",
+      "font_size": 9.0,
+      "bbox_width": 68.3
+    },
+    {
+      "id": 130,
+      "text": "開講計画書（",
+      "font_size": 9.0,
+      "bbox_width": 50.1
+    },
+    {
+      "id": 131,
+      "text": "2026年度）",
+      "font_size": 9.0,
+      "bbox_width": 41.0
+    },
+    {
+      "id": 132,
+      "text": "開講科目名",
+      "font_size": 7.6,
+      "bbox_width": 38.3
+    },
+    {
+      "id": 133,
+      "text": "（",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 134,
+      "text": "単位数）",
+      "font_size": 7.6,
+      "bbox_width": 26.8
+    },
+    {
+      "id": 135,
+      "text": "総合科学特論（",
+      "font_size": 7.6,
+      "bbox_width": 49.9
+    },
+    {
+      "id": 136,
+      "text": "院は大学院特別講義）",
+      "font_size": 7.6,
+      "bbox_width": 72.9
+    },
+    {
+      "id": 137,
+      "text": "[変革センター特別講座]",
+      "font_size": 7.6,
+      "bbox_width": 83.2
+    },
+    {
+      "id": 138,
+      "text": "(テーマ：",
+      "font_size": 7.6,
+      "bbox_width": 30.7
+    },
+    {
+      "id": 139,
+      "text": "web3・",
+      "font_size": 7.6,
+      "bbox_width": 19.1
+    },
+    {
+      "id": 140,
+      "text": "AI概論）",
+      "font_size": 7.6,
+      "bbox_width": 26.8
+    },
+    {
+      "id": 141,
+      "text": "（",
+      "font_size": 7.6,
+      "bbox_width": 3.8
+    },
+    {
+      "id": 142,
+      "text": "2単位）",
+      "font_size": 7.6,
+      "bbox_width": 23.0
+    },
+    {
+      "id": 143,
+      "text": "※日本語の授業",
+      "font_size": 7.0,
+      "bbox_width": 48.7
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "file": "2026416 第一回講義_s.pdf",
+  "profile": "slide",
+  "src": "ja",
+  "tgt": "en",
+  "stats": {
+    "total": 25,
+    "no_adjustment": 0,
+    "expand_box": 25,
+    "shrink_font": 0,
+    "skip_shrink": 0,
+    "overflow": 0
+  },
+  "overflow_details": [],
+  "all_results": [
+    {
+      "id": 0,
+      "source": "Podc as t",
+      "translation": "Podcast",
+      "orig_size": 34.9,
+      "final_size": 34.9,
+      "adjustments": [
+        "expand_box(right=+23.6pt,bottom=+344.0pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 1,
+      "source": "千 葉工業大学",
+      "translation": "Chiba Inst. of Tech.",
+      "orig_size": 21.0,
+      "final_size": 21.0,
+      "adjustments": [
+        "expand_box(right=+165.5pt,bottom=+615.1pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 2,
+      "source": "w e b 3 ・A I 概論",
+      "translation": "Intro to web3 & AI",
+      "orig_size": 21.0,
+      "final_size": 21.0,
+      "adjustments": [
+        "expand_box(right=+636.6pt,bottom=+656.8pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 3,
+      "source": "flotan",
+      "translation": "flotan",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+0.0pt,bottom=+355.9pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 4,
+      "source": "a.j.official",
+      "translation": "a.j.official",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+427.9pt,bottom=+428.9pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 5,
+      "source": "lylico",
+      "translation": "lylico",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+143.7pt,bottom=+490.4pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 6,
+      "source": "aikid0",
+      "translation": "aikid0",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+247.0pt,bottom=+46.3pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 7,
+      "source": "sabii",
+      "translation": "sabii",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+147.7pt,bottom=+43.7pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 8,
+      "source": "zirokokiira",
+      "translation": "zirokokiira",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+0.0pt,bottom=+246.0pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 9,
+      "source": "usagi",
+      "translation": "usagi",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+138.0pt,bottom=+747.9pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 10,
+      "source": "dicekeyx",
+      "translation": "dicekeyx",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+237.6pt,bottom=+225.9pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 11,
+      "source": "noel",
+      "translation": "noel",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+151.5pt,bottom=+167.1pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 12,
+      "source": "sushiyam",
+      "translation": "sushiyam",
+      "orig_size": 26.0,
+      "final_size": 26.0,
+      "adjustments": [
+        "expand_box(right=+656.6pt,bottom=+46.1pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 13,
+      "source": "w e b3 / A I 概論ポータルA p p",
+      "translation": "web3/AI Intro Portal App",
+      "orig_size": 63.7,
+      "final_size": 63.7,
+      "adjustments": [
+        "expand_box(right=+0.0pt,bottom=+214.9pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 14,
+      "source": "・ICH IG Oのやり と り   . . . e tc .",
+      "translation": "- ICHIGO interactions ... etc.",
+      "orig_size": 63.7,
+      "final_size": 63.7,
+      "adjustments": [
+        "expand_box(right=+0.0pt,bottom=+359.2pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 15,
+      "source": "GitHubのセットアップ",
+      "translation": "GitHub Setup",
+      "orig_size": 72.7,
+      "final_size": 72.7,
+      "adjustments": [
+        "expand_box(right=+12.8pt,bottom=+652.5pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 16,
+      "source": "manabaの",
+      "translation": "manaba's",
+      "orig_size": 25.0,
+      "final_size": 25.0,
+      "adjustments": [
+        "expand_box(right=+106.7pt,bottom=+349.5pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 17,
+      "source": "授業用ガス代(ETH送付）",
+      "translation": "Class gas fee (ETH sent)",
+      "orig_size": 18.0,
+      "final_size": 18.0,
+      "adjustments": [
+        "expand_box(right=+0.0pt,bottom=+511.8pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 18,
+      "source": "Discordコミュニティ",
+      "translation": "Discord community",
+      "orig_size": 17.0,
+      "final_size": 17.0,
+      "adjustments": [
+        "expand_box(right=+595.3pt,bottom=+623.6pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 19,
+      "source": "できない",
+      "translation": "can't",
+      "orig_size": 18.0,
+      "final_size": 18.0,
+      "adjustments": [
+        "expand_box(right=+411.1pt,bottom=+760.8pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 20,
+      "source": "が授業を 乗り 切る最大の勝ち筋！",
+      "translation": "is the key to passing the class!",
+      "orig_size": 46.8,
+      "final_size": 46.8,
+      "adjustments": [
+        "expand_box(right=+0.0pt,bottom=+279.0pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 21,
+      "source": "Vercel",
+      "translation": "Vercel",
+      "orig_size": 31.0,
+      "final_size": 31.0,
+      "adjustments": [
+        "expand_box(right=+0.0pt,bottom=+453.1pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 22,
+      "source": "プログラム",
+      "translation": "Program",
+      "orig_size": 31.0,
+      "final_size": 31.0,
+      "adjustments": [
+        "expand_box(right=+495.3pt,bottom=+207.0pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 23,
+      "source": "（再）一旦このパターンを 確立し たらあと は 応用！",
+      "translation": "(Recap) Set the pattern, then apply it!",
+      "orig_size": 46.8,
+      "final_size": 46.8,
+      "adjustments": [
+        "expand_box(right=+0.0pt,bottom=+842.0pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 24,
+      "source": "①対話型のコ ン テ ン ツ 開発設定",
+      "translation": "1. Interactive content dev setup",
+      "orig_size": 36.0,
+      "final_size": 36.0,
+      "adjustments": [
+        "expand_box(right=+5.3pt,bottom=+667.5pt)"
+      ],
+      "overflow": false
+    }
+  ]
+}

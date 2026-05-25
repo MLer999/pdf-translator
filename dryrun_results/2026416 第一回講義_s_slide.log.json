@@ -1,0 +1,16 @@
+{
+  "file": "2026416 第一回講義_s.pdf",
+  "profile": "slide",
+  "src": "ja",
+  "tgt": "en",
+  "stats": {
+    "total_spans": 211,
+    "no_adjustment": 1,
+    "shrink_font": 14,
+    "expand_box": 210,
+    "skip_shrink": 0,
+    "retry": 0,
+    "overflow_warning": 0
+  },
+  "overflows": []
+}

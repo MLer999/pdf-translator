@@ -1,0 +1,2596 @@
+{
+  "input": "pdf\\案内用_2026_総合科学特論（web3・AI概論）授業計画.pdf",
+  "output": "test_dryrun.pdf",
+  "config": {
+    "src_lang": "ja",
+    "tgt_lang": "en",
+    "profile": "table",
+    "min_font_ratio": 0.9,
+    "max_box_expand_ratio": 1.05,
+    "retranslate_attempts": 3,
+    "api_model": "claude-sonnet-4-5",
+    "batch_size": 30,
+    "cjk_font": "china-ss",
+    "latin_font": "helv",
+    "dry_run": true,
+    "skip_shrink_below_pt": 5.0,
+    "table_density_threshold": 0.6
+  },
+  "stats": {
+    "total_spans": 107,
+    "no_adjustment": 0,
+    "shrink_font": 29,
+    "expand_box": 107,
+    "overflow_warning": 0
+  },
+  "spans": [
+    {
+      "page": 0,
+      "id": 0,
+      "source": "1．基本計画",
+      "translation": "translated",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        71.4000015258789,
+        39.439842224121094,
+        113.52281188964844,
+        46.999839782714844
+      ],
+      "final_bbox": [
+        71.4000015258789,
+        39.439842224121094,
+        768.8643295288086,
+        49.483848571777344
+      ],
+      "adjustments": [
+        "expand_box(right=+655.3pt,bottom=+2.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 1,
+      "source": "開講概要",
+      "translation": "transla",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        297.239990234375,
+        50.239830017089844,
+        327.8428955078125,
+        57.799827575683594
+      ],
+      "final_bbox": [
+        297.239990234375,
+        50.239830017089844,
+        422.34363708496096,
+        69.6433090209961
+      ],
+      "adjustments": [
+        "expand_box(right=+94.5pt,bottom=+11.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 2,
+      "source": "学年・学期",
+      "translation": "translate",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        432.8437194824219,
+        50.239830017089844,
+        471.1268310546875,
+        57.799827575683594
+      ],
+      "final_bbox": [
+        432.8437194824219,
+        50.239830017089844,
+        495.42457885742186,
+        112.87986602783204
+      ],
+      "adjustments": [
+        "expand_box(right=+24.3pt,bottom=+55.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 3,
+      "source": "曜日・時限",
+      "translation": "translate",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        498.12432861328125,
+        50.239830017089844,
+        536.407470703125,
+        57.799827575683594
+      ],
+      "final_bbox": [
+        498.12432861328125,
+        50.239830017089844,
+        548.8254272460938,
+        124.21536026000977
+      ],
+      "adjustments": [
+        "expand_box(right=+12.4pt,bottom=+66.4pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 4,
+      "source": "特別講師 予定人数",
+      "translation": "translated text",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        550.2052001953125,
+        50.239830017089844,
+        615.3717041015625,
+        57.799827575683594
+      ],
+      "final_bbox": [
+        550.2052001953125,
+        50.239830017089844,
+        629.6199279785156,
+        131.55689163208007
+      ],
+      "adjustments": [
+        "expand_box(right=+14.2pt,bottom=+73.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 5,
+      "source": "履修人数",
+      "translation": "transla",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        631.2030639648438,
+        50.239830017089844,
+        661.8059692382812,
+        57.799827575683594
+      ],
+      "final_bbox": [
+        631.2030639648438,
+        50.239830017089844,
+        699.3844299316406,
+        121.15929336547852
+      ],
+      "adjustments": [
+        "expand_box(right=+37.6pt,bottom=+63.4pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 6,
+      "source": "科目責任者",
+      "translation": "translate",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        703.559814453125,
+        50.239830017089844,
+        741.8436889648438,
+        57.799827575683594
+      ],
+      "final_bbox": [
+        703.559814453125,
+        50.239830017089844,
+        831.6964172363281,
+        131.77985916137698
+      ],
+      "adjustments": [
+        "expand_box(right=+89.9pt,bottom=+74.0pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 7,
+      "source": "デジタル化の急速な進展に伴い、AI エージェントや生成AI をはじめとした新しい",
+      "translation": "translated text translated text translated text translated text translat",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.36000061035156,
+        70.9592514038086,
+        408.77642822265625,
+        76.479248046875
+      ],
+      "final_bbox": [
+        210.36000061035156,
+        70.9592514038086,
+        798.3896911621093,
+        77.2344139099121
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+389.6pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 8,
+      "source": "技術が日々生まれ、インターネット上の情報環境と開発手法は大きく変化してい",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.36000061035156,
+        77.31832122802734,
+        408.7763671875,
+        82.83831787109375
+      ],
+      "final_bbox": [
+        210.36000061035156,
+        77.31832122802734,
+        798.3896850585938,
+        83.59348373413086
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+389.6pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 9,
+      "source": "ます。こうした社会的変化の中で、企業や組織では主体的に課題を見つけ出し、",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.36000061035156,
+        83.6773910522461,
+        407.22509765625,
+        89.1973876953125
+      ],
+      "final_bbox": [
+        210.36000061035156,
+        83.6773910522461,
+        798.2345581054688,
+        89.9525535583496
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+391.0pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 10,
+      "source": "AI エージェントを含む多様なテクノロジーを適切に選択・活用しながら、実践的",
+      "translation": "translated text translated text translated text translated text tran",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.36000061035156,
+        90.03646087646484,
+        409.07989501953125,
+        95.55645751953125
+      ],
+      "final_bbox": [
+        210.36000061035156,
+        90.03646087646484,
+        798.4200378417969,
+        96.31159591674805
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+389.3pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 11,
+      "source": "に課題解決へと導くアプローチが求められています。",
+      "translation": "translated text translated text translated",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.519999980926514,
+      "orig_bbox": [
+        210.36000061035156,
+        96.39550018310547,
+        340.9852294921875,
+        101.91549682617188
+      ],
+      "final_bbox": [
+        210.36000061035156,
+        96.39550018310547,
+        791.6105712890626,
+        108.39377059936524
+      ],
+      "adjustments": [
+        "expand_box(right=+450.6pt,bottom=+6.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 12,
+      "source": "本講座では、",
+      "translation": "translated",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.36000061035156,
+        109.11357879638672,
+        241.6252899169922,
+        114.63357543945312
+      ],
+      "final_bbox": [
+        210.36000061035156,
+        109.11357879638672,
+        243.29452514648438,
+        115.3945915222168
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+1.7pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 13,
+      "source": "AI エージェント、生成AI 、ブロックチェーン技術、ノーコード／",
+      "translation": "translated text translated text translated text translated",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        243.47999572753906,
+        109.1190414428711,
+        403.55987548828125,
+        114.6390380859375
+      ],
+      "final_bbox": [
+        243.47999572753906,
+        109.1190414428711,
+        797.8680358886719,
+        115.39513778686523
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+394.3pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 14,
+      "source": "ローコード開発など近年の技術潮流を体系的に学び、これらを基盤として新しい",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        115.4791488647461,
+        408.7762145996094,
+        120.9991455078125
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        115.4791488647461,
+        415.8536071777344,
+        121.75505294799805
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+7.1pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 15,
+      "source": "サービスやアプリケーションの構想・設計・開発を行います。",
+      "translation": "translated text translated text translated text tr",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        121.83904266357422,
+        363.0651550292969,
+        127.35903930664062
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        121.83904266357422,
+        364.7344177246094,
+        128.1151321411133
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+1.7pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 16,
+      "source": "特に、対話型でプ",
+      "translation": "translated tex",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        364.9198913574219,
+        121.83916473388672,
+        408.4339599609375,
+        127.35916137695312
+      ],
+      "final_bbox": [
+        364.9198913574219,
+        121.83916473388672,
+        415.8193817138672,
+        128.11514434814453
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+7.4pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 17,
+      "source": "ロトタイプを高速に生成・改善できる「バイブコーディング」の実践を通じて、",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        128.1991424560547,
+        407.22515869140625,
+        133.71914672851562
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        128.1991424560547,
+        415.69850158691406,
+        134.47427825927736
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+8.5pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 18,
+      "source": "AI エージェントと共にプロセスを進めながら協働する開発スタイルを身につける",
+      "translation": "translated text translated text translated text translated text tran",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        134.5581817626953,
+        408.3236083984375,
+        140.07818603515625
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        134.5581817626953,
+        415.8083465576172,
+        140.83331756591798
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+7.5pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 19,
+      "source": "ことを重視します。",
+      "translation": "translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.519999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        140.91722106933594,
+        258.1852111816406,
+        146.43722534179688
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        140.91722106933594,
+        400.7945068359375,
+        152.91549224853514
+      ],
+      "adjustments": [
+        "expand_box(right=+142.6pt,bottom=+6.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 20,
+      "source": "学習方法としては反転授業の手法を採用し、基礎となる講義はUdaci ty および",
+      "translation": "translated text translated text translated text translated text translat",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        153.6352996826172,
+        403.3445129394531,
+        159.15530395507812
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        153.6352996826172,
+        415.31043701171876,
+        159.91043548583986
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+12.0pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 21,
+      "source": "ASU の教材を活用します。教材に基づく主要な講義内容は自宅学習とし、授業時",
+      "translation": "translated text translated text translated text translated text tran",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        159.9943389892578,
+        409.07977294921875,
+        165.51434326171875
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        159.9943389892578,
+        415.8839630126953,
+        166.26947479248048
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+6.8pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 22,
+      "source": "間ではインタビューや分析結果の共有、アイデア検討、プロトタイプ改善、プレ",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        166.35337829589844,
+        408.26287841796875,
+        171.87338256835938
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        166.35337829589844,
+        415.8022735595703,
+        172.6285140991211
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+7.5pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 23,
+      "source": "ゼンテーションなど、実践的なアウトプットを中心に進めていきます。",
+      "translation": "translated text translated text translated text translate",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.519999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        172.71241760253906,
+        385.1451416015625,
+        178.232421875
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        172.71241760253906,
+        796.0265625,
+        184.71068878173827
+      ],
+      "adjustments": [
+        "expand_box(right=+410.9pt,bottom=+6.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 24,
+      "source": "なお、本講座は最終的にプロトタイプを発展させ、発表可能な水準まで完成度を",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        185.4304962158203,
+        408.2794494628906,
+        190.95050048828125
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        185.4304962158203,
+        798.3399932861328,
+        191.70563201904298
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+390.1pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 25,
+      "source": "高めることを目指します。そのため、授業外でのインタビュー、企画立案、開発",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        191.78953552246094,
+        409.0798034667969,
+        197.30953979492188
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        191.78953552246094,
+        798.4200286865234,
+        198.0646713256836
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+389.3pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 26,
+      "source": "作業など、多岐にわたる取り組みが必須となります。これらの活動に継続的・主",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        198.14857482910156,
+        409.07977294921875,
+        203.6685791015625
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        198.14857482910156,
+        798.4200256347656,
+        204.42371063232423
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+389.3pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 27,
+      "source": "体的にコミットできない場合、受講は推奨できません。受講生には積極的な参加",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        204.5076141357422,
+        409.0796203613281,
+        210.02761840820312
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        204.5076141357422,
+        798.4200103759765,
+        210.78274993896486
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+389.3pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 28,
+      "source": "とプロジェクト遂行への責任が求められます。",
+      "translation": "translated text translated text trans",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.519999980926514,
+      "orig_bbox": [
+        210.35989379882812,
+        210.8666534423828,
+        324.4251708984375,
+        216.38665771484375
+      ],
+      "final_bbox": [
+        210.35989379882812,
+        210.8666534423828,
+        789.9545654296876,
+        253.62025756835936
+      ],
+      "adjustments": [
+        "expand_box(right=+465.5pt,bottom=+37.2pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 29,
+      "source": "M1・M2 春学期",
+      "translation": "translated text",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        416.6399841308594,
+        118.99987030029297,
+        466.4407653808594,
+        126.55986785888672
+      ],
+      "final_bbox": [
+        416.6399841308594,
+        118.99987030029297,
+        804.1561248779296,
+        127.31512298583985
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+337.7pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 30,
+      "source": "B3・4年生 前期",
+      "translation": "translated text",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        416.6399841308594,
+        127.39904022216797,
+        470.28277587890625,
+        134.95904541015625
+      ],
+      "final_bbox": [
+        416.6399841308594,
+        127.39904022216797,
+        501.9240325927734,
+        135.71428680419922
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+31.6pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 31,
+      "source": "※ライブ配信形式",
+      "translation": "translated tex",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        416.6399841308594,
+        135.79820251464844,
+        481.8034362792969,
+        143.35821533203125
+      ],
+      "final_bbox": [
+        416.6399841308594,
+        135.79820251464844,
+        503.0760986328125,
+        151.6727096557617
+      ],
+      "adjustments": [
+        "expand_box(right=+21.3pt,bottom=+8.3pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 32,
+      "source": "授業期間：",
+      "translation": "translate",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        416.6399841308594,
+        152.59654235839844,
+        451.14385986328125,
+        160.15655517578125
+      ],
+      "final_bbox": [
+        416.6399841308594,
+        152.59654235839844,
+        487.9126281738281,
+        160.91179656982422
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+36.8pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 33,
+      "source": "4/16-7/16まで",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        416.6399841308594,
+        160.99571228027344,
+        469.54339599609375,
+        168.55572509765625
+      ],
+      "final_bbox": [
+        416.6399841308594,
+        160.99571228027344,
+        804.4663879394532,
+        236.2737075805664
+      ],
+      "adjustments": [
+        "expand_box(right=+334.9pt,bottom=+67.7pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 34,
+      "source": "木曜日",
+      "translation": "trans",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        505.4397277832031,
+        131.59486389160156,
+        528.3616943359375,
+        139.15487670898438
+      ],
+      "final_bbox": [
+        505.4397277832031,
+        131.59486389160156,
+        611.19619140625,
+        139.91011810302734
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+82.8pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 35,
+      "source": "7・8限",
+      "translation": "transla",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        505.4397277832031,
+        139.99403381347656,
+        528.3609008789062,
+        147.55404663085938
+      ],
+      "final_bbox": [
+        505.4397277832031,
+        139.99403381347656,
+        572.2065673828125,
+        148.30928802490234
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+43.8pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 36,
+      "source": "15：00-17：00",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        491.998046875,
+        148.39320373535156,
+        541.861572265625,
+        155.95321655273438
+      ],
+      "final_bbox": [
+        491.998046875,
+        148.39320373535156,
+        612.5461791992187,
+        247.57691345214846
+      ],
+      "adjustments": [
+        "expand_box(right=+70.7pt,bottom=+91.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 37,
+      "source": "5名",
+      "translation": "tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        577.0783081054688,
+        139.7521209716797,
+        588.478759765625,
+        147.3121337890625
+      ],
+      "final_bbox": [
+        577.0783081054688,
+        139.7521209716797,
+        617.2078979492187,
+        550.4111694335938
+      ],
+      "adjustments": [
+        "expand_box(right=+28.7pt,bottom=+403.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 38,
+      "source": "学部・大学院：",
+      "translation": "translated t",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        620.4000244140625,
+        128.19923400878906,
+        656.2801513671875,
+        133.71923828125
+      ],
+      "final_bbox": [
+        620.4000244140625,
+        128.19923400878906,
+        823.1400634765625,
+        134.47436981201173
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+166.9pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 39,
+      "source": "600名程度",
+      "translation": "translated",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.519999980926514,
+      "orig_bbox": [
+        620.4000244140625,
+        134.5582733154297,
+        648.0001220703125,
+        140.07827758789062
+      ],
+      "final_bbox": [
+        620.4000244140625,
+        134.5582733154297,
+        690.7680297851563,
+        146.5565444946289
+      ],
+      "adjustments": [
+        "expand_box(right=+42.8pt,bottom=+6.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 40,
+      "source": "社会人：",
+      "translation": "transla",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.019999980926514,
+      "orig_bbox": [
+        620.4000244140625,
+        147.27635192871094,
+        642.4801025390625,
+        152.79635620117188
+      ],
+      "final_bbox": [
+        620.4000244140625,
+        147.27635192871094,
+        690.2160278320313,
+        153.5514877319336
+      ],
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+47.7pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 41,
+      "source": "380名程度",
+      "translation": "translated",
+      "orig_font_size": 5.519999980926514,
+      "final_font_size": 5.519999980926514,
+      "orig_bbox": [
+        620.4000244140625,
+        153.63539123535156,
+        648.0001220703125,
+        159.1553955078125
+      ],
+      "final_bbox": [
+        620.4000244140625,
+        153.63539123535156,
+        822.312060546875,
+        247.647412109375
+      ],
+      "adjustments": [
+        "expand_box(right=+174.3pt,bottom=+88.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 42,
+      "source": "伊藤　穰一学長",
+      "translation": "translated t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        695.52001953125,
+        139.99986267089844,
+        749.1651000976562,
+        147.55987548828125
+      ],
+      "final_bbox": [
+        695.52001953125,
+        139.99986267089844,
+        832.4285583496094,
+        226.53964080810547
+      ],
+      "adjustments": [
+        "expand_box(right=+83.3pt,bottom=+79.0pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 43,
+      "source": "2．授業計画",
+      "translation": "translated",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        71.4000015258789,
+        235.5198516845703,
+        113.52281188964844,
+        243.07986450195312
+      ],
+      "final_bbox": [
+        71.4000015258789,
+        235.5198516845703,
+        660.3242965698242,
+        243.94384307861327
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+546.8pt,bottom=+0.9pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 44,
+      "source": "授業週",
+      "translation": "trans",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        83.04000091552734,
+        244.0398406982422,
+        105.96192169189453,
+        251.599853515625
+      ],
+      "final_bbox": [
+        83.04000091552734,
+        244.0398406982422,
+        141.06018447875977,
+        257.32386779785156
+      ],
+      "adjustments": [
+        "expand_box(right=+35.1pt,bottom=+5.7pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 45,
+      "source": "授業テーマ",
+      "translation": "translate",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        144.95999145507812,
+        244.0398406982422,
+        182.50143432617188,
+        251.599853515625
+      ],
+      "final_bbox": [
+        144.95999145507812,
+        244.0398406982422,
+        377.3532470703125,
+        258.50904541015626
+      ],
+      "adjustments": [
+        "expand_box(right=+194.9pt,bottom=+6.9pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 46,
+      "source": "1",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        257.9598693847656,
+        96.41999816894531,
+        265.5198669433594
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        257.9598693847656,
+        117.10200119018555,
+        276.1038757324219
+      ],
+      "adjustments": [
+        "expand_box(right=+20.7pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 47,
+      "source": "AIエージェント時代の開発と学習の全体像",
+      "translation": "translated text translated text tran",
+      "orig_font_size": 4.920000076293945,
+      "final_font_size": 4.920000076293945,
+      "orig_bbox": [
+        119.4000015258789,
+        259.2767333984375,
+        206.1602325439453,
+        264.1967468261719
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        259.2767333984375,
+        210.15601501464843,
+        276.22125549316405
+      ],
+      "adjustments": [
+        "expand_box(right=+4.0pt,bottom=+12.0pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 48,
+      "source": "2",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        277.2798767089844,
+        96.41999816894531,
+        284.8398742675781
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        277.2798767089844,
+        117.31799926757813,
+        295.4238555908203
+      ],
+      "adjustments": [
+        "expand_box(right=+20.9pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 49,
+      "source": "課題発見と“問い”の深掘り",
+      "translation": "translated text transla",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        119.63999938964844,
+        277.55731201171875,
+        199.35218811035156,
+        284.5173034667969
+      ],
+      "final_bbox": [
+        119.63999938964844,
+        277.55731201171875,
+        209.47521057128907,
+        296.4836395263672
+      ],
+      "adjustments": [
+        "expand_box(right=+10.1pt,bottom=+12.0pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 50,
+      "source": "3",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        296.599853515625,
+        96.41999816894531,
+        304.15985107421875
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        296.599853515625,
+        117.10200119018555,
+        314.7438598632813
+      ],
+      "adjustments": [
+        "expand_box(right=+20.7pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 51,
+      "source": "価値仮説づくり（アイデア拡張と絞り込み）",
+      "translation": "translated text translated text tran",
+      "orig_font_size": 5.039999961853027,
+      "final_font_size": 5.039999961853027,
+      "orig_bbox": [
+        119.4000015258789,
+        297.813232421875,
+        207.000244140625,
+        302.8532409667969
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        297.813232421875,
+        210.2400161743164,
+        315.3623565673828
+      ],
+      "adjustments": [
+        "expand_box(right=+3.2pt,bottom=+12.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 52,
+      "source": "4",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        315.91986083984375,
+        96.41999816894531,
+        323.4798583984375
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        315.91986083984375,
+        117.10200119018555,
+        334.0638671875
+      ],
+      "adjustments": [
+        "expand_box(right=+20.7pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 53,
+      "source": "チーム開発基礎（AI × GitHub協働）",
+      "translation": "translated text translated text transla",
+      "orig_font_size": 5.760000228881836,
+      "final_font_size": 5.760000228881836,
+      "orig_bbox": [
+        119.4000015258789,
+        316.75225830078125,
+        207.239990234375,
+        322.51226806640625
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        316.75225830078125,
+        210.2639907836914,
+        335.4020050048828
+      ],
+      "adjustments": [
+        "expand_box(right=+3.0pt,bottom=+12.9pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 54,
+      "source": "5",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        335.2398681640625,
+        96.41999816894531,
+        342.79986572265625
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        335.2398681640625,
+        116.99399871826172,
+        353.38384704589845
+      ],
+      "adjustments": [
+        "expand_box(right=+20.6pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 55,
+      "source": "AIエージェント時代の創造性とこれからの学び方",
+      "translation": "translated text translated text translate",
+      "orig_font_size": 4.320000171661377,
+      "final_font_size": 4.320000171661377,
+      "orig_bbox": [
+        119.27999877929688,
+        336.8341979980469,
+        206.7600860595703,
+        341.1541748046875
+      ],
+      "final_bbox": [
+        119.27999877929688,
+        336.8341979980469,
+        210.21600036621095,
+        354.3262054443359
+      ],
+      "adjustments": [
+        "expand_box(right=+3.5pt,bottom=+13.2pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 56,
+      "source": "6",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        354.5598449707031,
+        96.41999816894531,
+        362.1198425292969
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        354.5598449707031,
+        117.10200119018555,
+        372.7038513183594
+      ],
+      "adjustments": [
+        "expand_box(right=+20.7pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 57,
+      "source": "ユースケース事例① + イテレーション①",
+      "translation": "translated text translated text tran",
+      "orig_font_size": 5.159999847412109,
+      "final_font_size": 5.159999847412109,
+      "orig_bbox": [
+        119.4000015258789,
+        355.7897644042969,
+        205.20050048828125,
+        360.9497375488281
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        355.7897644042969,
+        210.06004180908204,
+        373.6937683105469
+      ],
+      "adjustments": [
+        "expand_box(right=+4.9pt,bottom=+12.7pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 58,
+      "source": "7",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        373.8798522949219,
+        96.41999816894531,
+        381.4398498535156
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        373.8798522949219,
+        117.10200119018555,
+        392.02385864257815
+      ],
+      "adjustments": [
+        "expand_box(right=+20.7pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 59,
+      "source": "ユースケース事例② + イテレーション②",
+      "translation": "translated text translated text tran",
+      "orig_font_size": 5.159999847412109,
+      "final_font_size": 5.159999847412109,
+      "orig_bbox": [
+        119.4000015258789,
+        375.1097717285156,
+        205.20050048828125,
+        380.2697448730469
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        375.1097717285156,
+        210.06004180908204,
+        392.1565673828125
+      ],
+      "adjustments": [
+        "expand_box(right=+4.9pt,bottom=+11.9pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 60,
+      "source": "8",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        393.1998596191406,
+        96.41999816894531,
+        400.7598571777344
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        393.1998596191406,
+        117.31799926757813,
+        411.3438659667969
+      ],
+      "adjustments": [
+        "expand_box(right=+20.9pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 61,
+      "source": "中間発表",
+      "translation": "transla",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        119.63999938964844,
+        393.4773254394531,
+        147.47999572753906,
+        400.43731689453125
+      ],
+      "final_bbox": [
+        119.63999938964844,
+        393.4773254394531,
+        204.28799133300782,
+        412.41851196289065
+      ],
+      "adjustments": [
+        "expand_box(right=+56.8pt,bottom=+12.0pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 62,
+      "source": "9",
+      "translation": "t",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        92.63999938964844,
+        412.5198669433594,
+        96.41999816894531,
+        420.0798645019531
+      ],
+      "final_bbox": [
+        92.63999938964844,
+        412.5198669433594,
+        117.10200119018555,
+        430.66387329101565
+      ],
+      "adjustments": [
+        "expand_box(right=+20.7pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 63,
+      "source": "ユースケース事例③ +  イテレーション③",
+      "translation": "translated text translated text trans",
+      "orig_font_size": 5.159999847412109,
+      "final_font_size": 5.159999847412109,
+      "orig_bbox": [
+        119.4000015258789,
+        413.749755859375,
+        206.76036071777344,
+        418.90972900390625
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        413.749755859375,
+        210.21602783203124,
+        431.6537322998047
+      ],
+      "adjustments": [
+        "expand_box(right=+3.5pt,bottom=+12.7pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 64,
+      "source": "10",
+      "translation": "tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        90.72000122070312,
+        431.8398742675781,
+        98.3404769897461,
+        439.3998718261719
+      ],
+      "final_bbox": [
+        90.72000122070312,
+        431.8398742675781,
+        117.29404907226562,
+        449.9838806152344
+      ],
+      "adjustments": [
+        "expand_box(right=+19.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 65,
+      "source": "ユースケース事例④ + イテレーション④",
+      "translation": "translated text translated text tran",
+      "orig_font_size": 5.159999847412109,
+      "final_font_size": 5.159999847412109,
+      "orig_bbox": [
+        119.4000015258789,
+        433.0697326660156,
+        205.20050048828125,
+        438.2297058105469
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        433.0697326660156,
+        210.06004180908204,
+        450.6159942626953
+      ],
+      "adjustments": [
+        "expand_box(right=+4.9pt,bottom=+12.4pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 66,
+      "source": "11",
+      "translation": "tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        90.72000122070312,
+        451.1598815917969,
+        98.3404769897461,
+        458.7198791503906
+      ],
+      "final_bbox": [
+        90.72000122070312,
+        451.1598815917969,
+        117.29404907226562,
+        469.3038604736328
+      ],
+      "adjustments": [
+        "expand_box(right=+19.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 67,
+      "source": "ピッチデッキ（発表構成・ストーリー）",
+      "translation": "translated text translated text",
+      "orig_font_size": 5.760000228881836,
+      "final_font_size": 5.760000228881836,
+      "orig_bbox": [
+        119.4000015258789,
+        451.99224853515625,
+        204.96018981933594,
+        457.75225830078125
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        451.99224853515625,
+        210.0360107421875,
+        469.9562561035156
+      ],
+      "adjustments": [
+        "expand_box(right=+5.1pt,bottom=+12.2pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 68,
+      "source": "12",
+      "translation": "tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        90.72000122070312,
+        470.4798583984375,
+        98.3404769897461,
+        478.03985595703125
+      ],
+      "final_bbox": [
+        90.72000122070312,
+        470.4798583984375,
+        117.29404907226562,
+        488.6238647460938
+      ],
+      "adjustments": [
+        "expand_box(right=+19.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 69,
+      "source": "仕上げ（プロトタイプ・表現・スライド）",
+      "translation": "translated text translated text tr",
+      "orig_font_size": 5.760000228881836,
+      "final_font_size": 5.760000228881836,
+      "orig_bbox": [
+        119.4000015258789,
+        471.312255859375,
+        206.27981567382812,
+        477.072265625
+      ],
+      "final_bbox": [
+        119.4000015258789,
+        471.312255859375,
+        210.1681930541992,
+        488.7768249511719
+      ],
+      "adjustments": [
+        "expand_box(right=+3.9pt,bottom=+11.7pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 70,
+      "source": "13",
+      "translation": "tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        90.72000122070312,
+        489.79986572265625,
+        98.3404769897461,
+        497.35986328125
+      ],
+      "final_bbox": [
+        90.72000122070312,
+        489.79986572265625,
+        117.5100471496582,
+        585.4159423828125
+      ],
+      "adjustments": [
+        "expand_box(right=+19.2pt,bottom=+88.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 71,
+      "source": "最終プレゼンテーション",
+      "translation": "translated text tra",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        119.63999938964844,
+        490.07733154296875,
+        187.8076171875,
+        497.0373229980469
+      ],
+      "final_bbox": [
+        119.63999938964844,
+        490.07733154296875,
+        208.3207534790039,
+        585.3836883544922
+      ],
+      "adjustments": [
+        "expand_box(right=+20.5pt,bottom=+88.3pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 72,
+      "source": "最終発表に向けて体験設計、構成、スライド、プロトタイプの完成度を高める。",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.60023498535156,
+        470.276123046875,
+        435.3023376464844,
+        477.2361145019531
+      ],
+      "final_bbox": [
+        210.60023498535156,
+        470.276123046875,
+        602.1062469482422,
+        488.3611999511719
+      ],
+      "adjustments": [
+        "expand_box(right=+166.8pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 73,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        469.9998474121094,
+        705.0097045898438,
+        477.5598449707031
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        469.9998474121094,
+        828.0130187988282,
+        488.14385375976565
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 74,
+      "source": "完成したプロトタイプ／AIエージェントの発表を行い、学びを総括する。",
+      "translation": "translated text translated text translated text translated te",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        489.5973205566406,
+        414.06158447265625,
+        496.55731201171875
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        489.5973205566406,
+        599.9821716308594,
+        585.3356872558594
+      ],
+      "adjustments": [
+        "expand_box(right=+185.9pt,bottom=+88.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 75,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        489.3198547363281,
+        705.0097045898438,
+        496.8798522949219
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        489.3198547363281,
+        828.0130187988282,
+        585.3679412841797
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+88.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 76,
+      "source": "想定ユーザーの明確化、質問設計、検証ポイント整理など、インタビューの準備を行う。",
+      "translation": "translated text translated text translated text translated text translat",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        412.31732177734375,
+        463.26177978515625,
+        419.2773132324219
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        412.31732177734375,
+        604.9021911621094,
+        430.40130004882815
+      ],
+      "adjustments": [
+        "expand_box(right=+141.6pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 77,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        412.0398864746094,
+        705.0097045898438,
+        419.5998840332031
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        412.0398864746094,
+        828.0130187988282,
+        430.1838653564453
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 78,
+      "source": "授業内インタビューを通じてインサイト抽出・価値仮説とプロトタイプの大幅改善を行う。",
+      "translation": "translated text translated text translated text translated text translate",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        431.6372985839844,
+        462.0618591308594,
+        438.5972900390625
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        431.6372985839844,
+        604.7821990966797,
+        449.72130432128904
+      ],
+      "adjustments": [
+        "expand_box(right=+142.7pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 79,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        431.35986328125,
+        705.0097045898438,
+        438.91986083984375
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        431.35986328125,
+        828.0130187988282,
+        449.5038696289063
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 80,
+      "source": "価値を相手に伝えるための構成やストーリーを整理し、発表全体の流れを設計する。",
+      "translation": "translated text translated text translated text translated text tran",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        450.9573059082031,
+        456.5412292480469,
+        457.91729736328125
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        450.9573059082031,
+        604.2301361083985,
+        469.0402404785156
+      ],
+      "adjustments": [
+        "expand_box(right=+147.7pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 81,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        450.67987060546875,
+        705.0097045898438,
+        458.2398681640625
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        450.67987060546875,
+        828.0130187988282,
+        468.8238494873047
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 82,
+      "source": "ユースケース①を題材に価値構造を分析し、学びを自テーマへ応用し軽い改善（イテレーション）を行う。",
+      "translation": "translated text translated text translated text translated text translated text transl",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        354.3573303222656,
+        510.7819519042969,
+        361.31732177734375
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        354.3573303222656,
+        609.6542083740235,
+        372.4413360595703
+      ],
+      "adjustments": [
+        "expand_box(right=+98.9pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 83,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        354.0798645019531,
+        705.0097045898438,
+        361.6398620605469
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        354.0798645019531,
+        828.0130187988282,
+        372.2238708496094
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 84,
+      "source": "ユースケース②から成功要因を抽出し、学びを基にプロトタイプ案を調整する。",
+      "translation": "translated text translated text translated text translated text",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        373.6773376464844,
+        438.3011169433594,
+        380.6373291015625
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        373.6773376464844,
+        602.4061248779296,
+        391.7613159179688
+      ],
+      "adjustments": [
+        "expand_box(right=+164.1pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 85,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        373.3998718261719,
+        705.0097045898438,
+        380.9598693847656
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        373.3998718261719,
+        828.0130187988282,
+        391.54387817382815
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 86,
+      "source": "これまでの取り組み・価値仮説・検証内容を共有し、フィードバックを得て今後の方向性を定める。",
+      "translation": "translated text translated text translated text translated text translated text t",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        392.997314453125,
+        492.0622863769531,
+        399.9573059082031
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        392.997314453125,
+        607.7822418212891,
+        411.08132019042966
+      ],
+      "adjustments": [
+        "expand_box(right=+115.7pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 87,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        392.7198791503906,
+        705.0097045898438,
+        400.2798767089844
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        392.7198791503906,
+        828.0130187988282,
+        410.8638854980469
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 88,
+      "source": "課題から価値仮説を立て、AIを用いて複数案を拡張・比較し、方向性を見極める手法を学ぶ。",
+      "translation": "translated text translated text translated text translated text translated te",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        296.3973083496094,
+        481.0209045410156,
+        303.3572998046875
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        296.3973083496094,
+        606.6781036376954,
+        314.48131408691404
+      ],
+      "adjustments": [
+        "expand_box(right=+125.7pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 89,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        296.119873046875,
+        705.0097045898438,
+        303.67987060546875
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        296.119873046875,
+        828.0130187988282,
+        314.26385192871095
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 90,
+      "source": "GitHub を用いた基本的な協働方法を理解し、AIによるコードレビューや作業分担の進め方を学ぶ。",
+      "translation": "translated text translated text translated text translated text translated text translat",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        315.7173156738281,
+        496.6224670410156,
+        322.67730712890625
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        315.7173156738281,
+        608.2382598876953,
+        333.8013214111328
+      ],
+      "adjustments": [
+        "expand_box(right=+111.6pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 91,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        315.4398498535156,
+        705.0097045898438,
+        322.9998474121094
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        315.4398498535156,
+        828.0130187988282,
+        333.5838562011719
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 92,
+      "source": "AIエージェントと共に創造し続けるための思考の拡張と、変化の中で学びを更新する視点を身につける。",
+      "translation": "translated text translated text translated text translated text translated text transl",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        335.0373229980469,
+        511.861328125,
+        341.997314453125
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        335.0373229980469,
+        609.7621459960938,
+        353.12132873535154
+      ],
+      "adjustments": [
+        "expand_box(right=+97.9pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 93,
+      "source": "伊藤穰一",
+      "translation": "transla",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        334.7598571777344,
+        651.242919921875,
+        342.3198547363281
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        334.7598571777344,
+        822.6363403320313,
+        352.90386352539065
+      ],
+      "adjustments": [
+        "expand_box(right=+171.4pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 94,
+      "source": "授業内容",
+      "translation": "transla",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        399.0034484863281,
+        243.7979278564453,
+        429.6063537597656,
+        251.35794067382812
+      ],
+      "final_bbox": [
+        399.0034484863281,
+        243.7979278564453,
+        655.4286529541016,
+        257.1173858642578
+      ],
+      "adjustments": [
+        "expand_box(right=+225.8pt,bottom=+5.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 95,
+      "source": "担当教員",
+      "translation": "transla",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        680.52001953125,
+        243.5598602294922,
+        711.1229248046875,
+        251.119873046875
+      ],
+      "final_bbox": [
+        680.52001953125,
+        243.5598602294922,
+        828.6243408203125,
+        256.84385986328124
+      ],
+      "adjustments": [
+        "expand_box(right=+117.5pt,bottom=+5.7pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 96,
+      "source": "AI時代の開発プロセスを理解し、エージェント活用・バイブコーディングを踏まえた授業全体の流れを把握する。",
+      "translation": "translated text translated text translated text translated text translated text translated te",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        257.75732421875,
+        531.1824340820312,
+        264.7173156738281
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        257.75732421875,
+        611.6942565917968,
+        275.84132995605466
+      ],
+      "adjustments": [
+        "expand_box(right=+80.5pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 97,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        257.4798583984375,
+        705.0097045898438,
+        265.03985595703125
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        257.4798583984375,
+        828.0130187988282,
+        275.6238647460938
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 98,
+      "source": "身の回りの課題から価値の種を見つけ、AIとの対話を通じて問題の構造化・深い理解の方法を学ぶ。",
+      "translation": "translated text translated text translated text translated text translated text tr",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        210.59999084472656,
+        277.07733154296875,
+        503.70147705078125,
+        284.0373229980469
+      ],
+      "final_bbox": [
+        210.59999084472656,
+        277.07733154296875,
+        608.9461608886719,
+        295.16130981445315
+      ],
+      "adjustments": [
+        "expand_box(right=+105.2pt,bottom=+11.1pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 99,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        620.6400146484375,
+        276.79986572265625,
+        705.0097045898438,
+        284.35986328125
+      ],
+      "final_bbox": [
+        620.6400146484375,
+        276.79986572265625,
+        828.0130187988282,
+        294.9438720703125
+      ],
+      "adjustments": [
+        "expand_box(right=+123.0pt,bottom=+10.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 100,
+      "source": "「学部：総合科学特論（特別講座）」「大学院：大学院特別講義」開講計画書（2026年度）",
+      "translation": "translated text translated text translated text translated text translated te",
+      "orig_font_size": 9.0,
+      "final_font_size": 9.0,
+      "orig_bbox": [
+        234.239990234375,
+        25.117956161499023,
+        603.4525146484375,
+        34.117958068847656
+      ],
+      "final_bbox": [
+        234.239990234375,
+        25.117956161499023,
+        817.8572998046875,
+        48.62764282226563
+      ],
+      "adjustments": [
+        "expand_box(right=+214.4pt,bottom=+14.5pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 101,
+      "source": "開講科目名 （単位数）",
+      "translation": "translated text tra",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        99.72000122070312,
+        49.759849548339844,
+        176.46759033203125,
+        57.319847106933594
+      ],
+      "final_bbox": [
+        99.72000122070312,
+        49.759849548339844,
+        285.1627502441406,
+        119.95746307373048
+      ],
+      "adjustments": [
+        "expand_box(right=+108.7pt,bottom=+62.6pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 102,
+      "source": "総合科学特論（院は大学院特別講義）",
+      "translation": "translated text translated tex",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        71.40023803710938,
+        126.91719818115234,
+        198.07481384277344,
+        134.47720336914062
+      ],
+      "final_bbox": [
+        71.40023803710938,
+        126.91719818115234,
+        209.13138580322266,
+        135.2324447631836
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+11.1pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 103,
+      "source": "[ 変革センター特別講座]",
+      "translation": "translated text transla",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        71.40023803710938,
+        135.3163604736328,
+        158.42642211914062,
+        142.87637329101562
+      ],
+      "final_bbox": [
+        71.40023803710938,
+        135.3163604736328,
+        205.1665466308594,
+        143.6316146850586
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+46.7pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 104,
+      "source": "( テーマ：web3・AI 概論）",
+      "translation": "translated text translated tex",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.059999942779541,
+      "orig_bbox": [
+        71.40023803710938,
+        143.7155303955078,
+        159.66094970703125,
+        151.27554321289062
+      ],
+      "final_bbox": [
+        71.40023803710938,
+        143.7155303955078,
+        205.28999938964844,
+        152.0307846069336
+      ],
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+45.6pt,bottom=+0.8pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 105,
+      "source": "（2単位）",
+      "translation": "translate",
+      "orig_font_size": 7.559999942779541,
+      "final_font_size": 7.559999942779541,
+      "orig_bbox": [
+        71.40023803710938,
+        152.1147003173828,
+        105.90182495117188,
+        159.67471313476562
+      ],
+      "final_bbox": [
+        71.40023803710938,
+        152.1147003173828,
+        199.91408691406252,
+        227.93533782958986
+      ],
+      "adjustments": [
+        "expand_box(right=+94.0pt,bottom=+68.3pt)"
+      ],
+      "overflow_warning": false
+    },
+    {
+      "page": 0,
+      "id": 106,
+      "source": "※日本語の授業",
+      "translation": "translated t",
+      "orig_font_size": 6.960000038146973,
+      "final_font_size": 6.960000038146973,
+      "orig_bbox": [
+        721.0800170898438,
+        235.31517028808594,
+        769.8001708984375,
+        242.27517700195312
+      ],
+      "final_bbox": [
+        721.0800170898438,
+        235.31517028808594,
+        834.4920654296875,
+        559.9074737548829
+      ],
+      "adjustments": [
+        "expand_box(right=+64.7pt,bottom=+317.6pt)"
+      ],
+      "overflow_warning": false
+    }
+  ]
+}

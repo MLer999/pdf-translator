@@ -1,0 +1,1453 @@
+{
+  "file": "案内用_2026_総合科学特論（web3・AI概論）授業計画.pdf",
+  "n_pages": 1,
+  "pages": [
+    {
+      "page_index": 0,
+      "page_width": 841.7,
+      "page_height": 595.2,
+      "spans": [
+        {
+          "id": 0,
+          "text": "1．基本計画",
+          "x0": 57.0,
+          "y0": 25.04,
+          "x1": 99.12,
+          "y1": 32.6,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 1,
+          "text": "開講概要",
+          "x0": 282.84,
+          "y0": 35.84,
+          "x1": 313.44,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 2,
+          "text": "学年・",
+          "x0": 418.44,
+          "y0": 35.84,
+          "x1": 437.59,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 3,
+          "text": "学期",
+          "x0": 441.49,
+          "y0": 35.84,
+          "x1": 456.73,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 4,
+          "text": "曜日・",
+          "x0": 483.72,
+          "y0": 35.84,
+          "x1": 502.87,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 5,
+          "text": "時限",
+          "x0": 506.77,
+          "y0": 35.84,
+          "x1": 522.01,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 6,
+          "text": "特別講師",
+          "x0": 535.81,
+          "y0": 35.84,
+          "x1": 566.41,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 7,
+          "text": "予定人数",
+          "x0": 570.37,
+          "y0": 35.84,
+          "x1": 600.97,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 8,
+          "text": "履修人数",
+          "x0": 616.8,
+          "y0": 35.84,
+          "x1": 647.41,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 9,
+          "text": "科目責任者",
+          "x0": 689.16,
+          "y0": 35.84,
+          "x1": 727.44,
+          "y1": 43.4,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 10,
+          "text": "デジタル化の急速な進展に伴い、AIエージェントや生成AIをはじめとした新しい",
+          "x0": 195.96,
+          "y0": 56.56,
+          "x1": 394.38,
+          "y1": 62.08,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 11,
+          "text": "技術が日々生まれ、インターネット上の情報環境と開発手法は大きく変化してい",
+          "x0": 195.96,
+          "y0": 62.92,
+          "x1": 394.38,
+          "y1": 68.44,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 12,
+          "text": "ます。こうした社会的変化の中で、企業や組織では主体的に課題を見つけ出し、",
+          "x0": 195.96,
+          "y0": 69.27,
+          "x1": 392.83,
+          "y1": 74.79,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 13,
+          "text": "AIエージェントを含む多様なテクノロジーを適切に選択・活用しながら、実践的",
+          "x0": 195.96,
+          "y0": 75.63,
+          "x1": 394.68,
+          "y1": 81.15,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 14,
+          "text": "に課題解決へと導くアプローチが求められています。",
+          "x0": 195.96,
+          "y0": 81.99,
+          "x1": 326.59,
+          "y1": 87.51,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 15,
+          "text": "本講座では、AIエージェント、生成AI、ブロックチェーン技術、ノーコード／",
+          "x0": 195.96,
+          "y0": 94.71,
+          "x1": 389.16,
+          "y1": 100.24,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 16,
+          "text": "ローコード開発など近年の技術潮流を体系的に学び、これらを基盤として新しい",
+          "x0": 195.96,
+          "y0": 101.08,
+          "x1": 394.38,
+          "y1": 106.6,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 17,
+          "text": "サービスやアプリケーションの構想・設計・開発を行います。特に、対話型でプ",
+          "x0": 195.96,
+          "y0": 107.44,
+          "x1": 394.03,
+          "y1": 112.96,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 18,
+          "text": "ロトタイプを高速に生成・改善できる「バイブコーディング」の実践を通じて、",
+          "x0": 195.96,
+          "y0": 113.8,
+          "x1": 392.83,
+          "y1": 119.32,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 19,
+          "text": "AIエージェントと共にプロセスを進めながら協働する開発スタイルを身につける",
+          "x0": 195.96,
+          "y0": 120.16,
+          "x1": 393.92,
+          "y1": 125.68,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 20,
+          "text": "ことを重視します。",
+          "x0": 195.96,
+          "y0": 126.51,
+          "x1": 243.79,
+          "y1": 132.03,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 21,
+          "text": "学習方法としては反転授業の手法を採用し、基礎となる講義はUdacity",
+          "x0": 195.96,
+          "y0": 139.23,
+          "x1": 369.71,
+          "y1": 144.75,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 22,
+          "text": "および",
+          "x0": 372.6,
+          "y0": 139.23,
+          "x1": 388.94,
+          "y1": 144.75,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 23,
+          "text": "ASU",
+          "x0": 195.96,
+          "y0": 145.59,
+          "x1": 205.02,
+          "y1": 151.11,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 24,
+          "text": "の教材を活用します。教材に基づく主要な講義内容は自宅学習とし、授業時",
+          "x0": 207.0,
+          "y0": 145.59,
+          "x1": 394.68,
+          "y1": 151.11,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 25,
+          "text": "間ではインタビューや分析結果の共有、アイデア検討、プロトタイプ改善、プレ",
+          "x0": 195.96,
+          "y0": 151.95,
+          "x1": 393.86,
+          "y1": 157.47,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 26,
+          "text": "ゼンテーションなど、実践的なアウトプットを中心に進めていきます。",
+          "x0": 195.96,
+          "y0": 158.31,
+          "x1": 370.75,
+          "y1": 163.83,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 27,
+          "text": "なお、本講座は最終的にプロトタイプを発展させ、発表可能な水準まで完成度を",
+          "x0": 195.96,
+          "y0": 171.03,
+          "x1": 393.88,
+          "y1": 176.55,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 28,
+          "text": "高めることを目指します。そのため、授業外でのインタビュー、企画立案、開発",
+          "x0": 195.96,
+          "y0": 177.39,
+          "x1": 394.68,
+          "y1": 182.91,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 29,
+          "text": "作業など、多岐にわたる取り組みが必須となります。これらの活動に継続的・主",
+          "x0": 195.96,
+          "y0": 183.75,
+          "x1": 394.68,
+          "y1": 189.27,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 30,
+          "text": "体的にコミットできない場合、受講は推奨できません。受講生には積極的な参加",
+          "x0": 195.96,
+          "y0": 190.1,
+          "x1": 394.68,
+          "y1": 195.62,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 31,
+          "text": "とプロジェクト遂行への責任が求められます。",
+          "x0": 195.96,
+          "y0": 196.46,
+          "x1": 310.03,
+          "y1": 201.98,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 32,
+          "text": "M1・",
+          "x0": 402.24,
+          "y0": 104.6,
+          "x1": 413.7,
+          "y1": 112.16,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 33,
+          "text": "M2",
+          "x0": 417.6,
+          "y0": 104.6,
+          "x1": 425.22,
+          "y1": 112.16,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 34,
+          "text": "春学期",
+          "x0": 429.12,
+          "y0": 104.6,
+          "x1": 452.04,
+          "y1": 112.16,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 35,
+          "text": "B3・",
+          "x0": 402.24,
+          "y0": 112.99,
+          "x1": 413.7,
+          "y1": 120.55,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 36,
+          "text": "4年生",
+          "x0": 417.6,
+          "y0": 112.99,
+          "x1": 436.68,
+          "y1": 120.55,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 37,
+          "text": "前期",
+          "x0": 440.64,
+          "y0": 112.99,
+          "x1": 455.88,
+          "y1": 120.55,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 38,
+          "text": "※ライブ配信形式",
+          "x0": 406.08,
+          "y0": 121.39,
+          "x1": 467.4,
+          "y1": 128.95,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 39,
+          "text": "授業期間：",
+          "x0": 402.24,
+          "y0": 138.19,
+          "x1": 436.74,
+          "y1": 145.75,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 40,
+          "text": "4/16-7/16まで",
+          "x0": 406.08,
+          "y0": 146.59,
+          "x1": 455.14,
+          "y1": 154.15,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 41,
+          "text": "木曜日",
+          "x0": 491.04,
+          "y0": 117.19,
+          "x1": 513.96,
+          "y1": 124.75,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 42,
+          "text": "7・",
+          "x0": 491.04,
+          "y0": 125.59,
+          "x1": 498.66,
+          "y1": 133.15,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 43,
+          "text": "8限",
+          "x0": 502.56,
+          "y0": 125.59,
+          "x1": 513.96,
+          "y1": 133.15,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 44,
+          "text": "15：",
+          "x0": 477.6,
+          "y0": 133.99,
+          "x1": 489.06,
+          "y1": 141.55,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 45,
+          "text": "00-17：",
+          "x0": 492.96,
+          "y0": 133.99,
+          "x1": 515.94,
+          "y1": 141.55,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 46,
+          "text": "00",
+          "x0": 519.84,
+          "y0": 133.99,
+          "x1": 527.46,
+          "y1": 141.55,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 47,
+          "text": "5名",
+          "x0": 562.68,
+          "y0": 125.35,
+          "x1": 574.08,
+          "y1": 132.91,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 48,
+          "text": "学部・大学院：",
+          "x0": 606.0,
+          "y0": 113.8,
+          "x1": 641.88,
+          "y1": 119.32,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 49,
+          "text": "600名程度",
+          "x0": 608.76,
+          "y0": 120.16,
+          "x1": 633.6,
+          "y1": 125.68,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 50,
+          "text": "社会人：",
+          "x0": 608.76,
+          "y0": 132.87,
+          "x1": 628.08,
+          "y1": 138.39,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 51,
+          "text": "380名程度",
+          "x0": 608.76,
+          "y0": 139.23,
+          "x1": 633.6,
+          "y1": 144.75,
+          "font_size": 5.5,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 52,
+          "text": "伊藤",
+          "x0": 681.12,
+          "y0": 125.6,
+          "x1": 696.36,
+          "y1": 133.16,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 53,
+          "text": "穰一学長",
+          "x0": 704.16,
+          "y0": 125.6,
+          "x1": 734.77,
+          "y1": 133.16,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 54,
+          "text": "2．授業計画",
+          "x0": 57.0,
+          "y0": 221.12,
+          "x1": 99.12,
+          "y1": 228.68,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 55,
+          "text": "授業週",
+          "x0": 68.64,
+          "y0": 229.64,
+          "x1": 91.56,
+          "y1": 237.2,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 56,
+          "text": "授業テーマ",
+          "x0": 130.56,
+          "y0": 229.64,
+          "x1": 168.1,
+          "y1": 237.2,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 57,
+          "text": "1",
+          "x0": 78.24,
+          "y0": 243.56,
+          "x1": 82.02,
+          "y1": 251.12,
+          "font_size": 7.6,
+          "font_name": "AROCHX+MS-PGothic"
+        },
+        {
+          "id": 58,
+          "text": "AIエージェント時代の開発と学習の全体像",
+          "x0": 105.0,
+          "y0": 244.87,
+          "x1": 191.76,
+          "y1": 249.79,
+          "font_size": 4.9,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 59,
+          "text": "2",
+          "x0": 78.24,
+          "y0": 262.88,
+          "x1": 82.02,
+          "y1": 270.44,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 60,
+          "text": "課題発見と“問い”の深掘り",
+          "x0": 105.24,
+          "y0": 263.15,
+          "x1": 184.95,
+          "y1": 270.11,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 61,
+          "text": "3",
+          "x0": 78.24,
+          "y0": 282.2,
+          "x1": 82.02,
+          "y1": 289.76,
+          "font_size": 7.6,
+          "font_name": "AROCHX+MS-PGothic"
+        },
+        {
+          "id": 62,
+          "text": "価値仮説づくり（アイデア拡張と絞り込み）",
+          "x0": 105.0,
+          "y0": 283.41,
+          "x1": 192.6,
+          "y1": 288.45,
+          "font_size": 5.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 63,
+          "text": "4",
+          "x0": 78.24,
+          "y0": 301.52,
+          "x1": 82.02,
+          "y1": 309.08,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 64,
+          "text": "チーム開発基礎（AI",
+          "x0": 105.0,
+          "y0": 302.35,
+          "x1": 152.38,
+          "y1": 308.11,
+          "font_size": 5.8,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 65,
+          "text": "×",
+          "x0": 154.2,
+          "y0": 302.35,
+          "x1": 159.96,
+          "y1": 308.11,
+          "font_size": 5.8,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 66,
+          "text": "GitHub協働）",
+          "x0": 161.76,
+          "y0": 302.35,
+          "x1": 192.84,
+          "y1": 308.11,
+          "font_size": 5.8,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 67,
+          "text": "5",
+          "x0": 78.24,
+          "y0": 320.84,
+          "x1": 82.02,
+          "y1": 328.4,
+          "font_size": 7.6,
+          "font_name": "AROCHX+MS-PGothic"
+        },
+        {
+          "id": 68,
+          "text": "AIエージェント時代の創造性とこれからの学び方",
+          "x0": 104.88,
+          "y0": 322.43,
+          "x1": 192.36,
+          "y1": 326.75,
+          "font_size": 4.3,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 69,
+          "text": "6",
+          "x0": 78.24,
+          "y0": 340.16,
+          "x1": 82.02,
+          "y1": 347.72,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 70,
+          "text": "ユースケース事例①",
+          "x0": 105.0,
+          "y0": 341.39,
+          "x1": 149.4,
+          "y1": 346.55,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 71,
+          "text": "+",
+          "x0": 150.96,
+          "y0": 341.39,
+          "x1": 153.54,
+          "y1": 346.55,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 72,
+          "text": "イテレーション①",
+          "x0": 155.16,
+          "y0": 341.39,
+          "x1": 190.8,
+          "y1": 346.55,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 73,
+          "text": "7",
+          "x0": 78.24,
+          "y0": 359.48,
+          "x1": 82.02,
+          "y1": 367.04,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 74,
+          "text": "ユースケース事例②",
+          "x0": 105.0,
+          "y0": 360.71,
+          "x1": 149.4,
+          "y1": 365.87,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 75,
+          "text": "+",
+          "x0": 150.96,
+          "y0": 360.71,
+          "x1": 153.54,
+          "y1": 365.87,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 76,
+          "text": "イテレーション②",
+          "x0": 155.16,
+          "y0": 360.71,
+          "x1": 190.8,
+          "y1": 365.87,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 77,
+          "text": "8",
+          "x0": 78.24,
+          "y0": 378.8,
+          "x1": 82.02,
+          "y1": 386.36,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 78,
+          "text": "中間発表",
+          "x0": 105.24,
+          "y0": 379.07,
+          "x1": 133.08,
+          "y1": 386.03,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 79,
+          "text": "9",
+          "x0": 78.24,
+          "y0": 398.12,
+          "x1": 82.02,
+          "y1": 405.68,
+          "font_size": 7.6,
+          "font_name": "AROCHX+MS-PGothic"
+        },
+        {
+          "id": 80,
+          "text": "ユースケース事例③",
+          "x0": 105.0,
+          "y0": 399.35,
+          "x1": 149.4,
+          "y1": 404.51,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 81,
+          "text": "+",
+          "x0": 150.96,
+          "y0": 399.35,
+          "x1": 153.54,
+          "y1": 404.51,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 82,
+          "text": "イテレーション③",
+          "x0": 156.72,
+          "y0": 399.35,
+          "x1": 192.36,
+          "y1": 404.51,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 83,
+          "text": "10",
+          "x0": 76.32,
+          "y0": 417.44,
+          "x1": 83.94,
+          "y1": 425.0,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 84,
+          "text": "ユースケース事例④",
+          "x0": 105.0,
+          "y0": 418.67,
+          "x1": 149.4,
+          "y1": 423.83,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 85,
+          "text": "+",
+          "x0": 150.96,
+          "y0": 418.67,
+          "x1": 153.54,
+          "y1": 423.83,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 86,
+          "text": "イテレーション④",
+          "x0": 155.16,
+          "y0": 418.67,
+          "x1": 190.8,
+          "y1": 423.83,
+          "font_size": 5.2,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 87,
+          "text": "11",
+          "x0": 76.32,
+          "y0": 436.76,
+          "x1": 83.94,
+          "y1": 444.32,
+          "font_size": 7.6,
+          "font_name": "AROCHX+MS-PGothic"
+        },
+        {
+          "id": 88,
+          "text": "ピッチデッキ（発表構成・ストーリー）",
+          "x0": 105.0,
+          "y0": 437.59,
+          "x1": 190.56,
+          "y1": 443.35,
+          "font_size": 5.8,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 89,
+          "text": "12",
+          "x0": 76.32,
+          "y0": 456.08,
+          "x1": 83.94,
+          "y1": 463.64,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 90,
+          "text": "仕上げ（プロトタイプ・表現・スライド）",
+          "x0": 105.0,
+          "y0": 456.91,
+          "x1": 191.88,
+          "y1": 462.67,
+          "font_size": 5.8,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 91,
+          "text": "13",
+          "x0": 76.32,
+          "y0": 475.4,
+          "x1": 83.94,
+          "y1": 482.96,
+          "font_size": 7.6,
+          "font_name": "AROCHX+MS-PGothic"
+        },
+        {
+          "id": 92,
+          "text": "最終プレゼンテーション",
+          "x0": 105.24,
+          "y0": 475.67,
+          "x1": 173.41,
+          "y1": 482.63,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 93,
+          "text": "最終発表に向けて体験設計、構成、スライド、プロトタイプの完成度を高める。",
+          "x0": 196.2,
+          "y0": 455.87,
+          "x1": 420.9,
+          "y1": 462.83,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 94,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 455.6,
+          "x1": 690.61,
+          "y1": 463.16,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 95,
+          "text": "完成したプロトタイプ／AIエージェントの発表を行い、学びを総括する。",
+          "x0": 196.2,
+          "y0": 475.19,
+          "x1": 399.66,
+          "y1": 482.15,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 96,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 474.92,
+          "x1": 690.61,
+          "y1": 482.48,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 97,
+          "text": "想定ユーザーの明確化、質問設計、検証ポイント整理など、インタビューの準備を行う。",
+          "x0": 196.2,
+          "y0": 397.91,
+          "x1": 448.86,
+          "y1": 404.87,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 98,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 397.64,
+          "x1": 690.61,
+          "y1": 405.2,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 99,
+          "text": "授業内インタビューを通じてインサイト抽出・価値仮説とプロトタイプの大幅改善を行う。",
+          "x0": 196.2,
+          "y0": 417.23,
+          "x1": 447.66,
+          "y1": 424.19,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 100,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 416.96,
+          "x1": 690.61,
+          "y1": 424.52,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 101,
+          "text": "価値を相手に伝えるための構成やストーリーを整理し、発表全体の流れを設計する。",
+          "x0": 196.2,
+          "y0": 436.55,
+          "x1": 442.14,
+          "y1": 443.51,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 102,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 436.28,
+          "x1": 690.61,
+          "y1": 443.84,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 103,
+          "text": "ユースケース①を題材に価値構造を分析し、学びを自テーマへ応用し軽い改善（イテレーション）を行う。",
+          "x0": 196.2,
+          "y0": 339.95,
+          "x1": 496.38,
+          "y1": 346.91,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 104,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 339.68,
+          "x1": 690.61,
+          "y1": 347.24,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 105,
+          "text": "ユースケース②から成功要因を抽出し、学びを基にプロトタイプ案を調整する。",
+          "x0": 196.2,
+          "y0": 359.27,
+          "x1": 423.9,
+          "y1": 366.23,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 106,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 359.0,
+          "x1": 690.61,
+          "y1": 366.56,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 107,
+          "text": "これまでの取り組み・価値仮説・検証内容を共有し、フィードバックを得て今後の方向性を定める。",
+          "x0": 196.2,
+          "y0": 378.59,
+          "x1": 477.66,
+          "y1": 385.55,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 108,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 378.32,
+          "x1": 690.61,
+          "y1": 385.88,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 109,
+          "text": "課題から価値仮説を立て、AIを用いて複数案を拡張・比較し、方向性を見極める手法を学ぶ。",
+          "x0": 196.2,
+          "y0": 281.99,
+          "x1": 466.62,
+          "y1": 288.95,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 110,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 281.72,
+          "x1": 690.61,
+          "y1": 289.28,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 111,
+          "text": "GitHub",
+          "x0": 196.2,
+          "y0": 301.31,
+          "x1": 216.09,
+          "y1": 308.27,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 112,
+          "text": "を用いた基本的な協働方法を理解し、AIによるコードレビューや作業分担の進め方を学ぶ。",
+          "x0": 218.28,
+          "y0": 301.31,
+          "x1": 482.22,
+          "y1": 308.27,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 113,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 301.04,
+          "x1": 690.61,
+          "y1": 308.6,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 114,
+          "text": "AIエージェントと共に創造し続けるための思考の拡張と、変化の中で学びを更新する視点を身につける。",
+          "x0": 196.2,
+          "y0": 320.63,
+          "x1": 497.46,
+          "y1": 327.59,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 115,
+          "text": "伊藤穰一",
+          "x0": 606.24,
+          "y0": 320.36,
+          "x1": 636.84,
+          "y1": 327.92,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 116,
+          "text": "授業内容",
+          "x0": 384.6,
+          "y0": 229.39,
+          "x1": 415.21,
+          "y1": 236.95,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 117,
+          "text": "担当教員",
+          "x0": 666.12,
+          "y0": 229.16,
+          "x1": 696.72,
+          "y1": 236.72,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 118,
+          "text": "AI時代の開発プロセスを理解し、エージェント活用・バイブコーディングを踏まえた授業全体の流れを把握する。",
+          "x0": 196.2,
+          "y0": 243.35,
+          "x1": 516.78,
+          "y1": 250.31,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 119,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 243.08,
+          "x1": 690.61,
+          "y1": 250.64,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 120,
+          "text": "身の回りの課題から価値の種を見つけ、AIとの対話を通じて問題の構造化・深い理解の方法を学ぶ。",
+          "x0": 196.2,
+          "y0": 262.67,
+          "x1": 489.3,
+          "y1": 269.63,
+          "font_size": 7.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 121,
+          "text": "下瀬浩一、西村奈々、他",
+          "x0": 606.24,
+          "y0": 262.4,
+          "x1": 690.61,
+          "y1": 269.96,
+          "font_size": 7.6,
+          "font_name": "MWQWTZ+MS-Gothic"
+        },
+        {
+          "id": 122,
+          "text": "「",
+          "x0": 219.84,
+          "y0": 10.71,
+          "x1": 224.34,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 123,
+          "text": "学部：",
+          "x0": 228.96,
+          "y0": 10.71,
+          "x1": 251.69,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 124,
+          "text": "総合科学特論（",
+          "x0": 256.31,
+          "y0": 10.71,
+          "x1": 315.52,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 125,
+          "text": "特別講座）",
+          "x0": 320.14,
+          "y0": 10.71,
+          "x1": 361.1,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 126,
+          "text": "」",
+          "x0": 365.72,
+          "y0": 10.71,
+          "x1": 370.22,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 127,
+          "text": "「",
+          "x0": 374.84,
+          "y0": 10.71,
+          "x1": 379.34,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 128,
+          "text": "大学院：",
+          "x0": 383.96,
+          "y0": 10.71,
+          "x1": 415.82,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 129,
+          "text": "大学院特別講義」",
+          "x0": 420.43,
+          "y0": 10.71,
+          "x1": 488.75,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 130,
+          "text": "開講計画書（",
+          "x0": 493.37,
+          "y0": 10.71,
+          "x1": 543.46,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 131,
+          "text": "2026年度）",
+          "x0": 548.08,
+          "y0": 10.71,
+          "x1": 589.05,
+          "y1": 19.71,
+          "font_size": 9.0,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 132,
+          "text": "開講科目名",
+          "x0": 85.32,
+          "y0": 35.36,
+          "x1": 123.6,
+          "y1": 42.92,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 133,
+          "text": "（",
+          "x0": 127.57,
+          "y0": 35.36,
+          "x1": 131.35,
+          "y1": 42.92,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 134,
+          "text": "単位数）",
+          "x0": 135.24,
+          "y0": 35.36,
+          "x1": 162.07,
+          "y1": 42.92,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 135,
+          "text": "総合科学特論（",
+          "x0": 57.0,
+          "y0": 112.51,
+          "x1": 106.87,
+          "y1": 120.07,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 136,
+          "text": "院は大学院特別講義）",
+          "x0": 110.77,
+          "y0": 112.51,
+          "x1": 183.67,
+          "y1": 120.07,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 137,
+          "text": "[変革センター特別講座]",
+          "x0": 60.84,
+          "y0": 120.91,
+          "x1": 144.03,
+          "y1": 128.47,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 138,
+          "text": "(テーマ：",
+          "x0": 60.84,
+          "y0": 129.31,
+          "x1": 91.5,
+          "y1": 136.87,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 139,
+          "text": "web3・",
+          "x0": 95.4,
+          "y0": 129.31,
+          "x1": 114.54,
+          "y1": 136.87,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 140,
+          "text": "AI概論）",
+          "x0": 118.44,
+          "y0": 129.31,
+          "x1": 145.26,
+          "y1": 136.87,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 141,
+          "text": "（",
+          "x0": 60.84,
+          "y0": 137.71,
+          "x1": 64.62,
+          "y1": 145.27,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 142,
+          "text": "2単位）",
+          "x0": 68.52,
+          "y0": 137.71,
+          "x1": 91.5,
+          "y1": 145.27,
+          "font_size": 7.6,
+          "font_name": "NCKMHX+MS-PGothic"
+        },
+        {
+          "id": 143,
+          "text": "※日本語の授業",
+          "x0": 706.68,
+          "y0": 220.92,
+          "x1": 755.4,
+          "y1": 227.88,
+          "font_size": 7.0,
+          "font_name": "GNOMNL+BIZ-UDPGothic"
+        }
+      ]
+    }
+  ]
+}

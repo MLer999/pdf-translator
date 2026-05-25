@@ -1,0 +1,30 @@
+{
+  "source_file": "2026416 第一回講義_s.pdf",
+  "translations": [
+    {"id": 0, "translation": "Podcast", "char_count": 7, "within_limit": true},
+    {"id": 1, "translation": "Chiba Inst. of Tech.", "char_count": 20, "within_limit": false},
+    {"id": 2, "translation": "Intro to web3 & AI", "char_count": 18, "within_limit": true},
+    {"id": 3, "translation": "flotan", "char_count": 6, "within_limit": true},
+    {"id": 4, "translation": "a.j.official", "char_count": 12, "within_limit": true},
+    {"id": 5, "translation": "lylico", "char_count": 6, "within_limit": true},
+    {"id": 6, "translation": "aikid0", "char_count": 6, "within_limit": true},
+    {"id": 7, "translation": "sabii", "char_count": 5, "within_limit": true},
+    {"id": 8, "translation": "zirokokiira", "char_count": 11, "within_limit": true},
+    {"id": 9, "translation": "usagi", "char_count": 5, "within_limit": true},
+    {"id": 10, "translation": "dicekeyx", "char_count": 8, "within_limit": true},
+    {"id": 11, "translation": "noel", "char_count": 4, "within_limit": true},
+    {"id": 12, "translation": "sushiyam", "char_count": 8, "within_limit": true},
+    {"id": 13, "translation": "web3/AI Intro Portal App", "char_count": 24, "within_limit": true},
+    {"id": 14, "translation": "- ICHIGO interactions ... etc.", "char_count": 30, "within_limit": true},
+    {"id": 15, "translation": "GitHub Setup", "char_count": 12, "within_limit": true},
+    {"id": 16, "translation": "manaba's", "char_count": 8, "within_limit": true},
+    {"id": 17, "translation": "Class gas fee (ETH sent)", "char_count": 24, "within_limit": true},
+    {"id": 18, "translation": "Discord community", "char_count": 17, "within_limit": true},
+    {"id": 19, "translation": "can't", "char_count": 5, "within_limit": true},
+    {"id": 20, "translation": "is the key to passing the class!", "char_count": 32, "within_limit": true},
+    {"id": 21, "translation": "Vercel", "char_count": 6, "within_limit": true},
+    {"id": 22, "translation": "Program", "char_count": 7, "within_limit": true},
+    {"id": 23, "translation": "(Recap) Set the pattern, then apply it!", "char_count": 39, "within_limit": true},
+    {"id": 24, "translation": "1. Interactive content dev setup", "char_count": 32, "within_limit": true}
+  ]
+}

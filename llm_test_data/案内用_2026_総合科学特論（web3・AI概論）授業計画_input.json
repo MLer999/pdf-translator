@@ -1,0 +1,484 @@
+{
+  "source_file": "案内用_2026_総合科学特論（web3・AI概論）授業計画.pdf",
+  "profile": "table",
+  "src_lang": "ja",
+  "tgt_lang": "en",
+  "expected_length_ratio": 2.0,
+  "spans": [
+    {
+      "page": 0,
+      "text": "1． 基本計画",
+      "bbox": [
+        71.4,
+        548.2,
+        113.5,
+        555.8
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 42.1,
+      "height_pt": 7.6,
+      "char_count": 7,
+      "is_cjk": true,
+      "risk_score": 1.26,
+      "id": 0,
+      "max_chars_target": 15
+    },
+    {
+      "page": 0,
+      "text": "曜日・ 時限 特別講師  予定人数",
+      "bbox": [
+        498.1,
+        537.4,
+        615.4,
+        545.0
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 117.2,
+      "height_pt": 7.6,
+      "char_count": 17,
+      "is_cjk": true,
+      "risk_score": 1.1,
+      "id": 1,
+      "max_chars_target": 37
+    },
+    {
+      "page": 0,
+      "text": "科目責任者",
+      "bbox": [
+        703.6,
+        537.4,
+        741.8,
+        545.0
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 38.3,
+      "height_pt": 7.6,
+      "char_count": 5,
+      "is_cjk": true,
+      "risk_score": 0.99,
+      "id": 2,
+      "max_chars_target": 11
+    },
+    {
+      "page": 0,
+      "text": "デジ タ ル化の急速な進展に伴い、 AI エ ージ ェ ン ト や生成AI を はじ めと し た新し い",
+      "bbox": [
+        210.4,
+        518.7,
+        408.8,
+        524.2
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 198.4,
+      "height_pt": 5.5,
+      "char_count": 53,
+      "is_cjk": true,
+      "risk_score": 1.47,
+      "id": 3,
+      "max_chars_target": 116
+    },
+    {
+      "page": 0,
+      "text": "AI エ ージ ェ ン ト を 含む多様なテ ク ノ ロ ジ ーを 適切に選択・ 活用し ながら 、 実践的",
+      "bbox": [
+        210.4,
+        499.6,
+        409.1,
+        505.2
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 198.7,
+      "height_pt": 5.5,
+      "char_count": 54,
+      "is_cjk": true,
+      "risk_score": 1.5,
+      "id": 4,
+      "max_chars_target": 118
+    },
+    {
+      "page": 0,
+      "text": "本講座では、 AI エ ージ ェ ン ト 、 生成AI 、 ブ ロ ッ ク チェ ーン 技術、 ノ ーコ ード ／",
+      "bbox": [
+        210.4,
+        480.6,
+        403.6,
+        486.1
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 193.2,
+      "height_pt": 5.5,
+      "char_count": 57,
+      "is_cjk": true,
+      "risk_score": 1.63,
+      "id": 5,
+      "max_chars_target": 125
+    },
+    {
+      "page": 0,
+      "text": "M1・ M2  春学期",
+      "bbox": [
+        416.6,
+        468.6,
+        466.4,
+        476.2
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 49.8,
+      "height_pt": 7.6,
+      "char_count": 11,
+      "is_cjk": true,
+      "risk_score": 1.67,
+      "id": 6,
+      "max_chars_target": 24
+    },
+    {
+      "page": 0,
+      "text": "ロ ト タ イ プ を 高速に生成・ 改善でき る 「 バイ ブ コ ーディ ン グ」 の実践を 通じ て、",
+      "bbox": [
+        210.4,
+        461.5,
+        407.2,
+        467.0
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 196.9,
+      "height_pt": 5.5,
+      "char_count": 54,
+      "is_cjk": true,
+      "risk_score": 1.51,
+      "id": 7,
+      "max_chars_target": 118
+    },
+    {
+      "page": 0,
+      "text": "学部・ 大学院：",
+      "bbox": [
+        620.4,
+        461.5,
+        656.3,
+        467.0
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 35.9,
+      "height_pt": 5.5,
+      "char_count": 8,
+      "is_cjk": true,
+      "risk_score": 1.23,
+      "id": 8,
+      "max_chars_target": 17
+    },
+    {
+      "page": 0,
+      "text": "総合科学特論（ 院は大学院特別講義）",
+      "bbox": [
+        71.4,
+        460.7,
+        198.1,
+        468.3
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 126.7,
+      "height_pt": 7.6,
+      "char_count": 18,
+      "is_cjk": true,
+      "risk_score": 1.07,
+      "id": 9,
+      "max_chars_target": 39
+    },
+    {
+      "page": 0,
+      "text": "B3・ 4年生  前期",
+      "bbox": [
+        416.6,
+        460.2,
+        470.3,
+        467.8
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 53.6,
+      "height_pt": 7.6,
+      "char_count": 11,
+      "is_cjk": true,
+      "risk_score": 1.55,
+      "id": 10,
+      "max_chars_target": 24
+    },
+    {
+      "page": 0,
+      "text": "[ 変革セ ン タ ー特別講座]",
+      "bbox": [
+        71.4,
+        452.3,
+        158.4,
+        459.9
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 87.0,
+      "height_pt": 7.6,
+      "char_count": 16,
+      "is_cjk": true,
+      "risk_score": 1.39,
+      "id": 11,
+      "max_chars_target": 35
+    },
+    {
+      "page": 0,
+      "text": "こ と を 重視し ま す。",
+      "bbox": [
+        210.4,
+        448.8,
+        258.2,
+        454.3
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 47.8,
+      "height_pt": 5.5,
+      "char_count": 14,
+      "is_cjk": true,
+      "risk_score": 1.62,
+      "id": 12,
+      "max_chars_target": 30
+    },
+    {
+      "page": 0,
+      "text": "7・ 8限",
+      "bbox": [
+        505.4,
+        447.7,
+        528.4,
+        455.2
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 22.9,
+      "height_pt": 7.6,
+      "char_count": 5,
+      "is_cjk": true,
+      "risk_score": 1.65,
+      "id": 13,
+      "max_chars_target": 11
+    },
+    {
+      "page": 0,
+      "text": "( テ ーマ ： web3・ AI 概論）",
+      "bbox": [
+        71.4,
+        443.9,
+        159.7,
+        451.5
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 88.3,
+      "height_pt": 7.6,
+      "char_count": 21,
+      "is_cjk": true,
+      "risk_score": 1.8,
+      "id": 14,
+      "max_chars_target": 46
+    },
+    {
+      "page": 0,
+      "text": "15： 00-17： 00",
+      "bbox": [
+        492.0,
+        439.3,
+        541.9,
+        446.8
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 49.9,
+      "height_pt": 7.6,
+      "char_count": 13,
+      "is_cjk": false,
+      "risk_score": 1.97,
+      "id": 15,
+      "max_chars_target": 28
+    },
+    {
+      "page": 0,
+      "text": "ASU  の教材を 活用し ま す。 教材に基づく 主要な講義内容は自宅学習と し 、 授業時",
+      "bbox": [
+        210.4,
+        429.7,
+        409.1,
+        435.2
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 198.7,
+      "height_pt": 5.5,
+      "char_count": 47,
+      "is_cjk": true,
+      "risk_score": 1.31,
+      "id": 16,
+      "max_chars_target": 103
+    },
+    {
+      "page": 0,
+      "text": "4/16-7/16ま で",
+      "bbox": [
+        416.6,
+        426.6,
+        469.5,
+        434.2
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-PGothic",
+      "width_pt": 52.9,
+      "height_pt": 7.6,
+      "char_count": 12,
+      "is_cjk": true,
+      "risk_score": 1.71,
+      "id": 17,
+      "max_chars_target": 26
+    },
+    {
+      "page": 0,
+      "text": "間ではイ ン タ ビ ュ ーや分析結果の共有、 ア イ デア 検討、 プ ロ ト タ イ プ 改善、 プ レ",
+      "bbox": [
+        210.4,
+        423.3,
+        408.3,
+        428.8
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 197.9,
+      "height_pt": 5.5,
+      "char_count": 54,
+      "is_cjk": true,
+      "risk_score": 1.51,
+      "id": 18,
+      "max_chars_target": 118
+    },
+    {
+      "page": 0,
+      "text": "ゼン テ ーシ ョ ン など 、 実践的なア ウト プ ッ ト を 中心に進めていき ま す。",
+      "bbox": [
+        210.4,
+        417.0,
+        385.1,
+        422.5
+      ],
+      "font_size": 5.5,
+      "font_name": "MS-PGothic",
+      "width_pt": 174.8,
+      "height_pt": 5.5,
+      "char_count": 47,
+      "is_cjk": true,
+      "risk_score": 1.48,
+      "id": 19,
+      "max_chars_target": 103
+    },
+    {
+      "page": 0,
+      "text": "下瀬浩一、西村奈々、他",
+      "bbox": [
+        620.6,
+        310.8,
+        705.0,
+        318.4
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-Gothic",
+      "width_pt": 84.4,
+      "height_pt": 7.6,
+      "char_count": 11,
+      "is_cjk": true,
+      "risk_score": 0.99,
+      "id": 20,
+      "max_chars_target": 24
+    },
+    {
+      "page": 0,
+      "text": "課題発見と“問い”の深掘り",
+      "bbox": [
+        119.6,
+        310.7,
+        199.4,
+        317.6
+      ],
+      "font_size": 7.0,
+      "font_name": "MS-PGothic",
+      "width_pt": 79.7,
+      "height_pt": 7.0,
+      "char_count": 13,
+      "is_cjk": true,
+      "risk_score": 1.14,
+      "id": 21,
+      "max_chars_target": 28
+    },
+    {
+      "page": 0,
+      "text": "ユースケース事例② + イテレーション②",
+      "bbox": [
+        119.4,
+        214.9,
+        205.2,
+        220.1
+      ],
+      "font_size": 5.2,
+      "font_name": "MS-PGothic",
+      "width_pt": 85.8,
+      "height_pt": 5.2,
+      "char_count": 20,
+      "is_cjk": true,
+      "risk_score": 1.2,
+      "id": 22,
+      "max_chars_target": 44
+    },
+    {
+      "page": 0,
+      "text": "下瀬浩一、西村奈々、他",
+      "bbox": [
+        620.6,
+        194.9,
+        705.0,
+        202.5
+      ],
+      "font_size": 7.6,
+      "font_name": "MS-Gothic",
+      "width_pt": 84.4,
+      "height_pt": 7.6,
+      "char_count": 11,
+      "is_cjk": true,
+      "risk_score": 0.99,
+      "id": 23,
+      "max_chars_target": 24
+    },
+    {
+      "page": 0,
+      "text": "最終発表に向けて体験設計、構成、スライド、プロトタイプの完成度を高める。",
+      "bbox": [
+        210.6,
+        118.0,
+        435.3,
+        124.9
+      ],
+      "font_size": 7.0,
+      "font_name": "MS-PGothic",
+      "width_pt": 224.7,
+      "height_pt": 7.0,
+      "char_count": 36,
+      "is_cjk": true,
+      "risk_score": 1.12,
+      "id": 24,
+      "max_chars_target": 79
+    }
+  ]
+}

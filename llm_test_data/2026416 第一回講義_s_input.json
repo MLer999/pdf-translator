@@ -1,0 +1,484 @@
+{
+  "source_file": "2026416 第一回講義_s.pdf",
+  "profile": "slide",
+  "src_lang": "ja",
+  "tgt_lang": "en",
+  "expected_length_ratio": 2.0,
+  "spans": [
+    {
+      "page": 3,
+      "text": "Podc as t",
+      "bbox": [
+        812.3,
+        582.9,
+        973.8,
+        617.8
+      ],
+      "font_size": 34.9,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 161.5,
+      "height_pt": 34.9,
+      "char_count": 9,
+      "is_cjk": false,
+      "risk_score": 1.95,
+      "id": 0,
+      "max_chars_target": 19
+    },
+    {
+      "page": 6,
+      "text": "千 葉工業大学",
+      "bbox": [
+        679.6,
+        295.6,
+        816.1,
+        316.6
+      ],
+      "font_size": 21.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 136.5,
+      "height_pt": 21.0,
+      "char_count": 7,
+      "is_cjk": true,
+      "risk_score": 1.08,
+      "id": 1,
+      "max_chars_target": 15
+    },
+    {
+      "page": 6,
+      "text": "w e b 3 ・A I 概論",
+      "bbox": [
+        126.3,
+        249.2,
+        292.7,
+        270.2
+      ],
+      "font_size": 21.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 166.4,
+      "height_pt": 21.0,
+      "char_count": 15,
+      "is_cjk": true,
+      "risk_score": 1.89,
+      "id": 2,
+      "max_chars_target": 33
+    },
+    {
+      "page": 7,
+      "text": "flotan",
+      "bbox": [
+        1236.3,
+        578.6,
+        1319.8,
+        604.6
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 83.5,
+      "height_pt": 26.0,
+      "char_count": 6,
+      "is_cjk": false,
+      "risk_score": 1.87,
+      "id": 3,
+      "max_chars_target": 13
+    },
+    {
+      "page": 7,
+      "text": "a.j.official",
+      "bbox": [
+        380.6,
+        497.4,
+        524.6,
+        523.4
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 143.9,
+      "height_pt": 26.0,
+      "char_count": 12,
+      "is_cjk": false,
+      "risk_score": 2.17,
+      "id": 4,
+      "max_chars_target": 26
+    },
+    {
+      "page": 7,
+      "text": "lylico",
+      "bbox": [
+        768.2,
+        429.1,
+        840.3,
+        455.1
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 72.1,
+      "height_pt": 26.0,
+      "char_count": 6,
+      "is_cjk": false,
+      "risk_score": 2.16,
+      "id": 5,
+      "max_chars_target": 13
+    },
+    {
+      "page": 7,
+      "text": "aikid0",
+      "bbox": [
+        411.4,
+        420.0,
+        493.8,
+        446.0
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 82.5,
+      "height_pt": 26.0,
+      "char_count": 6,
+      "is_cjk": false,
+      "risk_score": 1.89,
+      "id": 6,
+      "max_chars_target": 13
+    },
+    {
+      "page": 7,
+      "text": "sabii",
+      "bbox": [
+        772.5,
+        354.5,
+        835.9,
+        380.5
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 63.4,
+      "height_pt": 26.0,
+      "char_count": 5,
+      "is_cjk": false,
+      "risk_score": 2.05,
+      "id": 7,
+      "max_chars_target": 11
+    },
+    {
+      "page": 7,
+      "text": "zirokokiira",
+      "bbox": [
+        1205.0,
+        279.4,
+        1351.2,
+        305.3
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 146.1,
+      "height_pt": 26.0,
+      "char_count": 11,
+      "is_cjk": false,
+      "risk_score": 1.96,
+      "id": 8,
+      "max_chars_target": 24
+    },
+    {
+      "page": 7,
+      "text": "usagi",
+      "bbox": [
+        175.5,
+        143.1,
+        243.7,
+        169.0
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 68.2,
+      "height_pt": 26.0,
+      "char_count": 5,
+      "is_cjk": false,
+      "risk_score": 1.91,
+      "id": 9,
+      "max_chars_target": 11
+    },
+    {
+      "page": 7,
+      "text": "dicekeyx",
+      "bbox": [
+        397.0,
+        143.1,
+        512.7,
+        169.0
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 115.7,
+      "height_pt": 26.0,
+      "char_count": 8,
+      "is_cjk": false,
+      "risk_score": 1.8,
+      "id": 10,
+      "max_chars_target": 17
+    },
+    {
+      "page": 7,
+      "text": "noel",
+      "bbox": [
+        776.7,
+        142.8,
+        831.7,
+        168.8
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 55.0,
+      "height_pt": 26.0,
+      "char_count": 4,
+      "is_cjk": false,
+      "risk_score": 1.89,
+      "id": 11,
+      "max_chars_target": 8
+    },
+    {
+      "page": 7,
+      "text": "sushiyam",
+      "bbox": [
+        148.7,
+        65.9,
+        270.5,
+        91.9
+      ],
+      "font_size": 26.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 121.8,
+      "height_pt": 26.0,
+      "char_count": 8,
+      "is_cjk": false,
+      "risk_score": 1.71,
+      "id": 12,
+      "max_chars_target": 17
+    },
+    {
+      "page": 12,
+      "text": "w e b3 / A I 概論ポータルA p p",
+      "bbox": [
+        294.3,
+        697.5,
+        1093.7,
+        761.2
+      ],
+      "font_size": 63.7,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 799.4,
+      "height_pt": 63.7,
+      "char_count": 24,
+      "is_cjk": true,
+      "risk_score": 1.91,
+      "id": 13,
+      "max_chars_target": 52
+    },
+    {
+      "page": 12,
+      "text": "・ICH IG Oのやり と り   . . . e tc .",
+      "bbox": [
+        511.8,
+        234.7,
+        1346.6,
+        298.4
+      ],
+      "font_size": 63.7,
+      "font_name": "Corporate-Logo-Medium",
+      "width_pt": 834.8,
+      "height_pt": 63.7,
+      "char_count": 31,
+      "is_cjk": true,
+      "risk_score": 2.37,
+      "id": 14,
+      "max_chars_target": 68
+    },
+    {
+      "page": 13,
+      "text": "GitHubのセットアップ",
+      "bbox": [
+        327.4,
+        202.3,
+        985.8,
+        275.0
+      ],
+      "font_size": 72.7,
+      "font_name": "Corporate-Logo-Medium",
+      "width_pt": 658.4,
+      "height_pt": 72.7,
+      "char_count": 13,
+      "is_cjk": true,
+      "risk_score": 1.44,
+      "id": 15,
+      "max_chars_target": 28
+    },
+    {
+      "page": 16,
+      "text": "manabaの",
+      "bbox": [
+        765.6,
+        586.7,
+        881.5,
+        611.7
+      ],
+      "font_size": 25.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 115.9,
+      "height_pt": 25.0,
+      "char_count": 7,
+      "is_cjk": true,
+      "risk_score": 1.51,
+      "id": 16,
+      "max_chars_target": 15
+    },
+    {
+      "page": 16,
+      "text": "授業用ガス代(ETH送付）",
+      "bbox": [
+        1097.7,
+        413.3,
+        1294.1,
+        431.3
+      ],
+      "font_size": 18.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 196.4,
+      "height_pt": 18.0,
+      "char_count": 13,
+      "is_cjk": true,
+      "risk_score": 1.19,
+      "id": 17,
+      "max_chars_target": 28
+    },
+    {
+      "page": 16,
+      "text": "Discordコミュニティ",
+      "bbox": [
+        202.7,
+        290.1,
+        338.6,
+        307.1
+      ],
+      "font_size": 17.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 136.0,
+      "height_pt": 17.0,
+      "char_count": 13,
+      "is_cjk": true,
+      "risk_score": 1.62,
+      "id": 18,
+      "max_chars_target": 28
+    },
+    {
+      "page": 16,
+      "text": "できない",
+      "bbox": [
+        487.1,
+        136.7,
+        543.2,
+        154.7
+      ],
+      "font_size": 18.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 56.1,
+      "height_pt": 18.0,
+      "char_count": 4,
+      "is_cjk": true,
+      "risk_score": 1.28,
+      "id": 19,
+      "max_chars_target": 8
+    },
+    {
+      "page": 18,
+      "text": "が授業を 乗り 切る最大の勝ち筋！",
+      "bbox": [
+        370.4,
+        643.2,
+        1069.6,
+        690.0
+      ],
+      "font_size": 46.8,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 699.2,
+      "height_pt": 46.8,
+      "char_count": 17,
+      "is_cjk": true,
+      "risk_score": 1.14,
+      "id": 20,
+      "max_chars_target": 37
+    },
+    {
+      "page": 18,
+      "text": "Vercel",
+      "bbox": [
+        1198.2,
+        465.6,
+        1297.5,
+        496.6
+      ],
+      "font_size": 31.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 99.3,
+      "height_pt": 31.0,
+      "char_count": 6,
+      "is_cjk": false,
+      "risk_score": 1.87,
+      "id": 21,
+      "max_chars_target": 13
+    },
+    {
+      "page": 18,
+      "text": "プログラム",
+      "bbox": [
+        332.4,
+        382.2,
+        449.7,
+        413.2
+      ],
+      "font_size": 31.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 117.4,
+      "height_pt": 31.0,
+      "char_count": 5,
+      "is_cjk": true,
+      "risk_score": 1.32,
+      "id": 22,
+      "max_chars_target": 11
+    },
+    {
+      "page": 19,
+      "text": "（再）一旦このパターンを 確立し たらあと は 応用！",
+      "bbox": [
+        223.3,
+        17.6,
+        1246.6,
+        64.4
+      ],
+      "font_size": 46.8,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 1023.2,
+      "height_pt": 46.8,
+      "char_count": 27,
+      "is_cjk": true,
+      "risk_score": 1.24,
+      "id": 23,
+      "max_chars_target": 59
+    },
+    {
+      "page": 21,
+      "text": "①対話型のコ ン テ ン ツ 開発設定",
+      "bbox": [
+        496.7,
+        222.3,
+        994.1,
+        258.3
+      ],
+      "font_size": 36.0,
+      "font_name": "Corporate-Logo-Bold",
+      "width_pt": 497.3,
+      "height_pt": 36.0,
+      "char_count": 19,
+      "is_cjk": true,
+      "risk_score": 1.38,
+      "id": 24,
+      "max_chars_target": 41
+    }
+  ]
+}

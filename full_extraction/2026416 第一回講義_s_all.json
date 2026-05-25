@@ -1,0 +1,157 @@
+{
+  "file": "2026416 第一回講義_s.pdf",
+  "n_pages": 3,
+  "pages": [
+    {
+      "page_index": 0,
+      "page_width": 1440.0,
+      "page_height": 810.0,
+      "spans": [
+        {
+          "id": 0,
+          "text": "check",
+          "x0": 1256.07,
+          "y0": 566.89,
+          "x1": 1349.98,
+          "y1": 595.81,
+          "font_size": 28.9,
+          "font_name": "AAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 1,
+          "text": "it!",
+          "x0": 1364.18,
+          "y0": 566.89,
+          "x1": 1407.68,
+          "y1": 595.81,
+          "font_size": 28.9,
+          "font_name": "AAAAAA+Corporate-Logo-Bold"
+        }
+      ]
+    },
+    {
+      "page_index": 1,
+      "page_width": 1440.0,
+      "page_height": 810.0,
+      "spans": [
+        {
+          "id": 0,
+          "text": "2",
+          "x0": 1359.0,
+          "y0": 725.94,
+          "x1": 1370.44,
+          "y1": 745.94,
+          "font_size": 20.0,
+          "font_name": "AAAAAA+NotoSans-Regular"
+        }
+      ]
+    },
+    {
+      "page_index": 2,
+      "page_width": 1440.0,
+      "page_height": 810.0,
+      "spans": [
+        {
+          "id": 0,
+          "text": "3",
+          "x0": 1359.0,
+          "y0": 726.48,
+          "x1": 1371.4,
+          "y1": 746.48,
+          "font_size": 20.0,
+          "font_name": "AAAAAA+rounded-mplus-1p-regular"
+        },
+        {
+          "id": 1,
+          "text": "w",
+          "x0": 537.11,
+          "y0": 371.71,
+          "x1": 579.82,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 2,
+          "text": "e",
+          "x0": 584.97,
+          "y0": 371.71,
+          "x1": 614.08,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 3,
+          "text": "b",
+          "x0": 619.25,
+          "y0": 371.71,
+          "x1": 651.38,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 4,
+          "text": "3",
+          "x0": 656.54,
+          "y0": 371.71,
+          "x1": 690.08,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 5,
+          "text": "/",
+          "x0": 695.25,
+          "y0": 371.71,
+          "x1": 724.3,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 6,
+          "text": "A",
+          "x0": 729.48,
+          "y0": 371.71,
+          "x1": 765.39,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 7,
+          "text": "I",
+          "x0": 770.55,
+          "y0": 371.71,
+          "x1": 789.54,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 8,
+          "text": "概",
+          "x0": 794.7,
+          "y0": 371.71,
+          "x1": 846.27,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        },
+        {
+          "id": 9,
+          "text": "論",
+          "x0": 851.41,
+          "y0": 371.71,
+          "x1": 902.98,
+          "y1": 423.28,
+          "font_size": 51.6,
+          "font_name": "BAAAAA+Corporate-Logo-Bold"
+        }
+      ]
+    }
+  ]
+}

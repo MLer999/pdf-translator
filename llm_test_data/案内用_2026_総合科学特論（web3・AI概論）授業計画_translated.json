@@ -1,0 +1,30 @@
+{
+  "source_file": "案内用_2026_総合科学特論（web3・AI概論）授業計画.pdf",
+  "translations": [
+    {"id": 0, "translation": "1. Basic Plan", "char_count": 13, "within_limit": true},
+    {"id": 1, "translation": "Day/Period Lecturer Enrollment", "char_count": 30, "within_limit": true},
+    {"id": 2, "translation": "Instructor", "char_count": 10, "within_limit": true},
+    {"id": 3, "translation": "With rapid digitalization, new tech such as AI agents and generative AI is emerging.", "char_count": 84, "within_limit": true},
+    {"id": 4, "translation": "Properly selecting and using diverse technologies including AI agents, in a practical way", "char_count": 90, "within_limit": true},
+    {"id": 5, "translation": "This course covers AI agents, generative AI, blockchain tech, no-code/", "char_count": 70, "within_limit": true},
+    {"id": 6, "translation": "M1/M2 Spring", "char_count": 12, "within_limit": true},
+    {"id": 7, "translation": "and rapidly generating/improving prototypes via \"vibe coding\" practice,", "char_count": 71, "within_limit": true},
+    {"id": 8, "translation": "Undergrad/Grad:", "char_count": 15, "within_limit": true},
+    {"id": 9, "translation": "Integrated Sci. (Grad: Spec. Lec.)", "char_count": 34, "within_limit": true},
+    {"id": 10, "translation": "B3/4 Spring", "char_count": 11, "within_limit": true},
+    {"id": 11, "translation": "[Transformation Ctr. Lec.]", "char_count": 26, "within_limit": true},
+    {"id": 12, "translation": "is emphasized.", "char_count": 14, "within_limit": true},
+    {"id": 13, "translation": "P. 7-8", "char_count": 6, "within_limit": true},
+    {"id": 14, "translation": "(Theme: web3/AI Intro)", "char_count": 22, "within_limit": true},
+    {"id": 15, "translation": "15:00-17:00", "char_count": 11, "within_limit": true},
+    {"id": 16, "translation": "ASU materials are used. Main lectures are self-study; class time", "char_count": 64, "within_limit": true},
+    {"id": 17, "translation": "4/16-7/16", "char_count": 9, "within_limit": true},
+    {"id": 18, "translation": "covers interviews, analysis sharing, ideation, prototype refinement, pre-", "char_count": 73, "within_limit": true},
+    {"id": 19, "translation": "sentations, focusing on practical outputs.", "char_count": 42, "within_limit": true},
+    {"id": 20, "translation": "Shimose, Nishimura et al", "char_count": 24, "within_limit": true},
+    {"id": 21, "translation": "Problem Finding & Inquiry", "char_count": 25, "within_limit": true},
+    {"id": 22, "translation": "Use Case 2 + Iteration 2", "char_count": 24, "within_limit": true},
+    {"id": 23, "translation": "Shimose, Nishimura et al", "char_count": 24, "within_limit": true},
+    {"id": 24, "translation": "Refine UX design, structure, slides, and prototype for the final presentation.", "char_count": 78, "within_limit": true}
+  ]
+}

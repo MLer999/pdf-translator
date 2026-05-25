@@ -1,0 +1,292 @@
+{
+  "file": "案内用_2026_総合科学特論（web3・AI概論）授業計画.pdf",
+  "profile": "table",
+  "src": "ja",
+  "tgt": "en",
+  "stats": {
+    "total": 25,
+    "no_adjustment": 0,
+    "expand_box": 25,
+    "shrink_font": 5,
+    "skip_shrink": 0,
+    "overflow": 0
+  },
+  "overflow_details": [],
+  "all_results": [
+    {
+      "id": 0,
+      "source": "1． 基本計画",
+      "translation": "1. Basic Plan",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+797.9pt,bottom=+399.8pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 1,
+      "source": "曜日・ 時限 特別講師  予定人数",
+      "translation": "Day/Period Lecturer Enrollment",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+79.4pt,bottom=+409.5pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 2,
+      "source": "科目責任者",
+      "translation": "Instructor",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+232.4pt,bottom=+409.5pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 3,
+      "source": "デジ タ ル化の急速な進展に伴い、 AI エ ージ ェ ン ト や生成AI を はじ めと し た新し い",
+      "translation": "With rapid digitalization, new tech such as AI agents and generative AI is emerging.",
+      "orig_size": 5.5,
+      "final_size": 5.5,
+      "adjustments": [
+        "expand_box(right=+532.1pt,bottom=+428.2pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 4,
+      "source": "AI エ ージ ェ ン ト を 含む多様なテ ク ノ ロ ジ ーを 適切に選択・ 活用し ながら 、 実践的",
+      "translation": "Properly selecting and using diverse technologies including AI agents, in a practical way",
+      "orig_size": 5.5,
+      "final_size": 5.5,
+      "adjustments": [
+        "expand_box(right=+531.8pt,bottom=+12.2pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 5,
+      "source": "本講座では、 AI エ ージ ェ ン ト 、 生成AI 、 ブ ロ ッ ク チェ ーン 技術、 ノ ーコ ード ／",
+      "translation": "This course covers AI agents, generative AI, blockchain tech, no-code/",
+      "orig_size": 5.5,
+      "final_size": 5.5,
+      "adjustments": [
+        "expand_box(right=+536.8pt,bottom=+12.2pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 6,
+      "source": "M1・ M2  春学期",
+      "translation": "M1/M2 Spring",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+480.2pt,bottom=+471.4pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 7,
+      "source": "ロ ト タ イ プ を 高速に生成・ 改善でき る 「 バイ ブ コ ーディ ン グ」 の実践を 通じ て、",
+      "translation": "and rapidly generating/improving prototypes via \"vibe coding\" practice,",
+      "orig_size": 5.5,
+      "final_size": 5.5,
+      "adjustments": [
+        "expand_box(right=+8.5pt,bottom=+12.2pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 8,
+      "source": "学部・ 大学院：",
+      "translation": "Undergrad/Grad:",
+      "orig_size": 5.5,
+      "final_size": 5.5,
+      "adjustments": [
+        "expand_box(right=+309.3pt,bottom=+479.7pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 9,
+      "source": "総合科学特論（ 院は大学院特別講義）",
+      "translation": "Integrated Sci. (Grad: Spec. Lec.)",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+11.1pt,bottom=+71.9pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 10,
+      "source": "B3・ 4年生  前期",
+      "translation": "B3/4 Spring",
+      "orig_size": 7.6,
+      "final_size": 7.1,
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+135.1pt,bottom=+0.7pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 11,
+      "source": "[ 変革セ ン タ ー特別講座]",
+      "translation": "[Transformation Ctr. Lec.]",
+      "orig_size": 7.6,
+      "final_size": 7.1,
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+46.8pt,bottom=+0.7pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 12,
+      "source": "こ と を 重視し ま す。",
+      "translation": "is emphasized.",
+      "orig_size": 5.5,
+      "final_size": 5.5,
+      "adjustments": [
+        "expand_box(right=+222.5pt,bottom=+6.5pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 13,
+      "source": "7・ 8限",
+      "translation": "P. 7-8",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+424.4pt,bottom=+74.0pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 14,
+      "source": "( テ ーマ ： web3・ AI 概論）",
+      "translation": "(Theme: web3/AI Intro)",
+      "orig_size": 7.6,
+      "final_size": 7.1,
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+45.6pt,bottom=+0.7pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 15,
+      "source": "15： 00-17： 00",
+      "translation": "15:00-17:00",
+      "orig_size": 7.6,
+      "final_size": 7.1,
+      "adjustments": [
+        "shrink_font(7.6→7.1pt) + expand_box(right=+412.3pt,bottom=+0.8pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 16,
+      "source": "ASU  の教材を 活用し ま す。 教材に基づく 主要な講義内容は自宅学習と し 、 授業時",
+      "translation": "ASU materials are used. Main lectures are self-study; class time",
+      "orig_size": 5.5,
+      "final_size": 5.5,
+      "adjustments": [
+        "expand_box(right=+6.8pt,bottom=+12.2pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 17,
+      "source": "4/16-7/16ま で",
+      "translation": "4/16-7/16",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+477.4pt,bottom=+23.4pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 18,
+      "source": "間ではイ ン タ ビ ュ ーや分析結果の共有、 ア イ デア 検討、 プ ロ ト タ イ プ 改善、 プ レ",
+      "translation": "covers interviews, analysis sharing, ideation, prototype refinement, pre-",
+      "orig_size": 5.5,
+      "final_size": 5.5,
+      "adjustments": [
+        "expand_box(right=+7.5pt,bottom=+0.8pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 19,
+      "source": "ゼン テ ーシ ョ ン など 、 実践的なア ウト プ ッ ト を 中心に進めていき ま す。",
+      "translation": "sentations, focusing on practical outputs.",
+      "orig_size": 5.5,
+      "final_size": 5.0,
+      "adjustments": [
+        "shrink_font(5.5→5.0pt) + expand_box(right=+553.4pt,bottom=+0.7pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 20,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "Shimose, Nishimura et al",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+265.5pt,bottom=+128.8pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 21,
+      "source": "課題発見と“問い”の深掘り",
+      "translation": "Problem Finding & Inquiry",
+      "orig_size": 7.0,
+      "final_size": 7.0,
+      "adjustments": [
+        "expand_box(right=+379.1pt,bottom=+113.7pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 22,
+      "source": "ユースケース事例② + イテレーション②",
+      "translation": "Use Case 2 + Iteration 2",
+      "orig_size": 5.2,
+      "final_size": 5.2,
+      "adjustments": [
+        "expand_box(right=+715.3pt,bottom=+81.5pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 23,
+      "source": "下瀬浩一、西村奈々、他",
+      "translation": "Shimose, Nishimura et al",
+      "orig_size": 7.6,
+      "final_size": 7.6,
+      "adjustments": [
+        "expand_box(right=+265.5pt,bottom=+97.5pt)"
+      ],
+      "overflow": false
+    },
+    {
+      "id": 24,
+      "source": "最終発表に向けて体験設計、構成、スライド、プロトタイプの完成度を高める。",
+      "translation": "Refine UX design, structure, slides, and prototype for the final presentation.",
+      "orig_size": 7.0,
+      "final_size": 7.0,
+      "adjustments": [
+        "expand_box(right=+508.2pt,bottom=+262.9pt)"
+      ],
+      "overflow": false
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "source_file": "veas-article-p137_7.pdf",
+  "profile": "paper",
+  "src_lang": "en",
+  "tgt_lang": "ja",
+  "expected_length_ratio": 0.6,
+  "spans": [
+    {
+      "page": 1,
+      "text": "two  parts  (Koestler  1989:  204–209).2  In  this  article  I  consider  “ghost”  in  the",
+      "bbox": [
+        56.7,
+        416.6,
+        384.9,
+        427.6
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 90,
+      "is_cjk": false,
+      "risk_score": 3.02,
+      "id": 0,
+      "max_chars_target": 59
+    },
+    {
+      "page": 1,
+      "text": "tasked  with  cybercrime,  destroys  it.  Shortly  before  it  was  destroyed,  it  con-",
+      "bbox": [
+        56.7,
+        268.5,
+        382.7,
+        279.5
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 326.0,
+      "height_pt": 11.0,
+      "char_count": 88,
+      "is_cjk": false,
+      "risk_score": 2.97,
+      "id": 1,
+      "max_chars_target": 58
+    },
+    {
+      "page": 1,
+      "text": "ally abused robots in the film are designed to rather self-destruct by a safety",
+      "bbox": [
+        56.7,
+        174.2,
+        384.9,
+        185.2
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 79,
+      "is_cjk": false,
+      "risk_score": 2.65,
+      "id": 2,
+      "max_chars_target": 52
+    },
+    {
+      "page": 2,
+      "text": "ety, objects become subjects (actors) and maintain relationships with humans,",
+      "bbox": [
+        56.7,
+        241.6,
+        384.9,
+        252.6
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 77,
+      "is_cjk": false,
+      "risk_score": 2.58,
+      "id": 3,
+      "max_chars_target": 50
+    },
+    {
+      "page": 2,
+      "text": "such  a  state  of  intelligence  is  regarded  as  having  attained  the  high  state  of",
+      "bbox": [
+        56.7,
+        120.4,
+        384.9,
+        131.4
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 90,
+      "is_cjk": false,
+      "risk_score": 3.02,
+      "id": 4,
+      "max_chars_target": 59
+    },
+    {
+      "page": 3,
+      "text": "Eastern AI?",
+      "bbox": [
+        79.4,
+        537.8,
+        127.2,
+        548.8
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 47.8,
+      "height_pt": 11.0,
+      "char_count": 11,
+      "is_cjk": false,
+      "risk_score": 2.53,
+      "id": 5,
+      "max_chars_target": 7
+    },
+    {
+      "page": 3,
+      "text": "axes  give  rise  to  four  categories  of  discursive  formations  on  AI:  1)  positivist",
+      "bbox": [
+        56.7,
+        295.4,
+        384.9,
+        306.4
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 91,
+      "is_cjk": false,
+      "risk_score": 3.05,
+      "id": 6,
+      "max_chars_target": 60
+    },
+    {
+      "page": 7,
+      "text": "rently, AI itself.",
+      "bbox": [
+        56.7,
+        201.2,
+        119.0,
+        212.2
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 62.3,
+      "height_pt": 11.0,
+      "char_count": 18,
+      "is_cjk": false,
+      "risk_score": 3.18,
+      "id": 7,
+      "max_chars_target": 11
+    },
+    {
+      "page": 9,
+      "text": "Due  to  its  origins  in Western  concepts  of  intelligence,  the  ability  to  logi-",
+      "bbox": [
+        68.0,
+        483.9,
+        382.7,
+        494.9
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 314.6,
+      "height_pt": 11.0,
+      "char_count": 87,
+      "is_cjk": false,
+      "risk_score": 3.04,
+      "id": 8,
+      "max_chars_target": 57
+    },
+    {
+      "page": 9,
+      "text": "being or to a machine. This study indicates that, in the West, intelligence is",
+      "bbox": [
+        56.7,
+        430.1,
+        384.9,
+        441.1
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 78,
+      "is_cjk": false,
+      "risk_score": 2.61,
+      "id": 9,
+      "max_chars_target": 51
+    },
+    {
+      "page": 9,
+      "text": "often equated with the ability to communicate and respond logically to ques-",
+      "bbox": [
+        56.7,
+        416.6,
+        382.7,
+        427.6
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 326.0,
+      "height_pt": 11.0,
+      "char_count": 76,
+      "is_cjk": false,
+      "risk_score": 2.56,
+      "id": 10,
+      "max_chars_target": 50
+    },
+    {
+      "page": 9,
+      "text": "its  that  individuals  acquire  the  linguistic  structure  of  signifier  and  signified",
+      "bbox": [
+        56.7,
+        322.4,
+        384.9,
+        333.4
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 90,
+      "is_cjk": false,
+      "risk_score": 3.02,
+      "id": 11,
+      "max_chars_target": 59
+    },
+    {
+      "page": 10,
+      "text": "there  is  no  separation  of  subject  and  object  (Nishida  1987:  141–143).  It  sees",
+      "bbox": [
+        56.7,
+        174.2,
+        384.9,
+        185.2
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 89,
+      "is_cjk": false,
+      "risk_score": 2.98,
+      "id": 12,
+      "max_chars_target": 58
+    },
+    {
+      "page": 13,
+      "text": "Vienna Journal of East Asian Studies 15 (2023) 137–158",
+      "bbox": [
+        141.0,
+        26.6,
+        382.7,
+        36.6
+      ],
+      "font_size": 10.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 241.7,
+      "height_pt": 10.0,
+      "char_count": 54,
+      "is_cjk": false,
+      "risk_score": 2.23,
+      "id": 13,
+      "max_chars_target": 35
+    },
+    {
+      "page": 14,
+      "text": "as the game’s time and location fluctuate. Diversity refers to the extensive range",
+      "bbox": [
+        56.7,
+        255.0,
+        384.9,
+        266.0
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 82,
+      "is_cjk": false,
+      "risk_score": 2.75,
+      "id": 14,
+      "max_chars_target": 54
+    },
+    {
+      "page": 15,
+      "text": "of  relationality,  on  the  contrary,  posits  that  the  existence  of  anything  relies",
+      "bbox": [
+        56.7,
+        551.3,
+        384.9,
+        562.3
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 90,
+      "is_cjk": false,
+      "risk_score": 3.02,
+      "id": 15,
+      "max_chars_target": 59
+    },
+    {
+      "page": 15,
+      "text": "By combining both intentionality and relationality, AI attempts to construct",
+      "bbox": [
+        68.0,
+        457.0,
+        384.3,
+        468.0
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 316.3,
+      "height_pt": 11.0,
+      "char_count": 76,
+      "is_cjk": false,
+      "risk_score": 2.64,
+      "id": 16,
+      "max_chars_target": 50
+    },
+    {
+      "page": 15,
+      "text": "a recurrent mechanism in which the two resonate and influence each other.",
+      "bbox": [
+        56.7,
+        443.5,
+        384.9,
+        454.5
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 73,
+      "is_cjk": false,
+      "risk_score": 2.45,
+      "id": 17,
+      "max_chars_target": 48
+    },
+    {
+      "page": 15,
+      "text": "nature of the AI system is classified as allopoietic.",
+      "bbox": [
+        79.4,
+        335.8,
+        286.0,
+        346.8
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 206.7,
+      "height_pt": 11.0,
+      "char_count": 53,
+      "is_cjk": false,
+      "risk_score": 2.82,
+      "id": 18,
+      "max_chars_target": 34
+    },
+    {
+      "page": 16,
+      "text": "an  internal  body  structure  (five  senses);  2)  the  capacity  to  interact  with  the",
+      "bbox": [
+        56.7,
+        389.7,
+        384.8,
+        400.7
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.1,
+      "height_pt": 11.0,
+      "char_count": 90,
+      "is_cjk": false,
+      "risk_score": 3.02,
+      "id": 19,
+      "max_chars_target": 59
+    },
+    {
+      "page": 16,
+      "text": "To  integrate  with  the  Eastern  artificial  intellect  successfully,  it  is  impera-",
+      "bbox": [
+        68.0,
+        214.7,
+        382.6,
+        225.7
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 314.6,
+      "height_pt": 11.0,
+      "char_count": 88,
+      "is_cjk": false,
+      "risk_score": 3.08,
+      "id": 20,
+      "max_chars_target": 58
+    },
+    {
+      "page": 17,
+      "text": "ity  of  its  paper.  Similarly,  it  cannot  mass-sensitively  perceive  things  like  the",
+      "bbox": [
+        56.7,
+        133.9,
+        384.9,
+        144.9
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.2,
+      "height_pt": 11.0,
+      "char_count": 91,
+      "is_cjk": false,
+      "risk_score": 3.05,
+      "id": 21,
+      "max_chars_target": 60
+    },
+    {
+      "page": 18,
+      "text": "liberation?  If  it  is  incapable  of  liberating  itself  from  personal  distress  and",
+      "bbox": [
+        56.7,
+        214.6,
+        384.8,
+        225.6
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 328.1,
+      "height_pt": 11.0,
+      "char_count": 89,
+      "is_cjk": false,
+      "risk_score": 2.98,
+      "id": 22,
+      "max_chars_target": 58
+    },
+    {
+      "page": 20,
+      "text": ".pdf (accessed: March 12, 2023).",
+      "bbox": [
+        68.0,
+        551.7,
+        187.1,
+        561.7
+      ],
+      "font_size": 10.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 119.0,
+      "height_pt": 10.0,
+      "char_count": 32,
+      "is_cjk": false,
+      "risk_score": 2.69,
+      "id": 23,
+      "max_chars_target": 21
+    },
+    {
+      "page": 21,
+      "text": "158",
+      "bbox": [
+        56.7,
+        618.6,
+        70.0,
+        629.6
+      ],
+      "font_size": 11.0,
+      "font_name": "Brill-Roman",
+      "width_pt": 13.3,
+      "height_pt": 11.0,
+      "char_count": 3,
+      "is_cjk": false,
+      "risk_score": 2.49,
+      "id": 24,
+      "max_chars_target": 3
+    }
+  ]
+}
